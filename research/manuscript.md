@@ -564,3 +564,258 @@ opportunities.
 The subsequent analysis therefore introduces
 portfolio covariance, correlation, volatility and
 stress testing to evaluate mandate resilience.
+
+## Chapter 6 — Portfolio Risk and Mandate Resilience
+
+### 6.1 Introduction
+
+The preceding capital allocation analysis
+establishes feasible investment capacity
+under liquidity, concentration and cash
+restrictions. However, allocations satisfying
+these restrictions may exhibit different
+levels of aggregate portfolio risk.
+
+This chapter extends the allocation framework
+through empirical volatility estimation,
+stress testing and mandate remediation.
+
+### 6.2 Historical Data and Sample Construction
+
+Daily adjusted closing prices for FXE, GLD,
+SPY and USO were retrieved from Yahoo Finance
+on November 25, 2026, using R and quantmod
+version 0.4.29.
+
+The historical return period extends from
+January 3, 2023 to December 31, 2025.
+
+The dataset contains 753 aligned price
+observations and 752 daily returns per security.
+
+The first five daily returns are used to
+demonstrate statistical and matrix-based
+portfolio risk calculations.
+
+The complete dataset is used for the
+primary empirical risk analysis.
+
+Reported validation identified no missing
+price or return observations.
+
+### 6.3 Descriptive Statistics and Diversification
+
+| Security | Mean Daily Return (%) | Annualised Volatility (%) |
+|---|---:|---:|
+| FXE | 0.0197 | 7.2672 |
+| GLD | 0.1182 | 16.3262 |
+| SPY | 0.0868 | 15.3433 |
+| USO | 0.0156 | 29.6124 |
+
+USO exhibits the highest standalone volatility
+while FXE exhibits the lowest.
+
+Full-sample correlations indicate relatively
+limited linear co-movement between several
+securities.
+
+The correlation between GLD and SPY is
+0.0806, compared with 0.8768 in the
+five-day methodological sample.
+
+The substantial difference demonstrates
+the sensitivity of correlation estimates
+to the selected observation period.
+
+### 6.4 Portfolio Risk Methodology
+
+Aggregate portfolio variance is calculated
+using the quadratic form:
+
+Portfolio variance = wᵀ Σ w
+
+Where w represents portfolio weights and
+Σ represents the historical covariance matrix.
+
+Cash is included in total portfolio NAV
+but is assigned zero return, variance
+and covariance.
+
+The variance calculation is verified against
+the sample variance of daily weighted
+portfolio returns.
+
+Annualised volatility is obtained by
+multiplying daily standard deviation
+by the square root of 252.
+
+### 6.5 Empirical Portfolio Risk Results
+
+| Portfolio | Deployment (USD m) | Annualised Volatility (%) |
+|---|---:|---:|
+| Minimum deployment | 15.0 | 7.4778 |
+| Baseline | 15.5 | 7.6187 |
+| Allocation 1 | 18.0 | 7.8816 |
+| Allocation 2 | 18.0 | 8.1130 |
+| Allocation 3 | 18.0 | 7.9816 |
+
+All five portfolios satisfy the illustrative
+10% annualised historical volatility ceiling.
+
+The minimum-deployment portfolio exhibits
+the lowest estimated volatility.
+
+Allocation 1 exhibits the lowest estimated
+volatility among the three evaluated
+USD 18 million deployment portfolios.
+
+These results demonstrate that alternative
+maximum-deployment allocations can produce
+different levels of aggregate portfolio risk.
+
+### 6.6 Hypothetical Macroeconomic Stress Testing
+
+Three hypothetical scenarios examine adverse
+growth conditions, US dollar strengthening
+and an inflation-related oil supply shock.
+
+| Scenario | Baseline Return (%) | Allocation 1 Return (%) |
+|---|---:|---:|
+| Growth shock | -4.3417 | -4.7500 |
+| USD strengthening | -5.1333 | -5.4167 |
+| Inflation and oil supply shock | 0.4000 | 0.1500 |
+
+The baseline exhibits more favourable
+outcomes across the specified scenarios.
+
+These results remain conditional on
+the assumed security price shocks.
+
+### 6.7 Passive Mandate Breaches
+
+Market-induced changes in portfolio NAV
+and individual security values can alter
+portfolio concentration weights without
+additional transactions.
+
+All six hypothetical stress cases produce
+GLD concentration breaches.
+
+Allocation 1 also breaches its minimum
+cash restriction under the inflation
+and oil supply shock.
+
+Historical volatility compliance therefore
+does not guarantee compliance with
+other portfolio mandate restrictions.
+
+### 6.8 Mandate Remediation and Liquidity
+
+Correcting one restriction may create
+another breach.
+
+Under the baseline growth shock, the
+minimum required GLD sale increases cash
+above its permitted maximum.
+
+Restoring compliance requires a GLD sale
+of USD 1.40125 million and an illustrative
+SPY purchase of USD 1.292 million.
+
+The specified remediation requires two
+trading days under stressed liquidity
+assumptions.
+
+Under Allocation 1's inflation shock,
+a single GLD sale of USD 0.5775 million
+restores both concentration and cash
+compliance within one assumed trading day.
+
+### 6.9 Concentration Buffers
+
+Restoring a security to its maximum
+permitted weight provides no immediate
+concentration headroom.
+
+The analysis investigates alternative
+GLD target weights of 23%, 24% and 25%.
+
+All three evaluated targets remain
+feasible under the specified cash and
+stressed liquidity constraints.
+
+Larger buffers require larger transactions
+and reduce exposure to the affected
+security.
+
+Buffer selection therefore involves a
+trade-off between investment exposure,
+execution requirements and mandate resilience.
+
+### 6.10 Historical Stress Event Analysis
+
+The lowest hypothetical fixed-weight daily
+portfolio returns within the historical
+sample occur on April 4, 2025.
+
+The baseline portfolio experiences a
+loss of 2.4707%, equivalent to approximately
+USD 1.4824 million.
+
+Allocation 1 experiences a loss of 2.6256%,
+equivalent to approximately USD 1.5754 million.
+
+Both portfolios experience passive GLD
+concentration breaches.
+
+Despite declining in absolute value, GLD
+increases in relative portfolio weight
+because its depreciation is smaller
+than the aggregate portfolio decline.
+
+### 6.11 Implications for Portfolio Selection
+
+The findings demonstrate that capital
+capacity, portfolio volatility and
+mandate resilience represent distinct
+dimensions of portfolio suitability.
+
+Maximum deployment does not necessarily
+produce the most desirable allocation.
+
+An informed investment recommendation
+must additionally consider economic
+conditions, expected investment outcomes
+and security-specific downside risks.
+
+### 6.12 Research Limitations
+
+Historical observations do not guarantee
+future return or volatility behaviour.
+
+The annualisation methodology assumes
+serially uncorrelated returns and stable
+daily variance.
+
+Fixed-weight calculations do not represent
+realised fund performance.
+
+Hypothetical scenarios do not establish
+probabilities of occurrence.
+
+Remediation calculations assume constant
+prices and exclude transaction costs.
+
+End-of-horizon remediation does not
+establish continuous mandate compliance.
+
+The volatility ceiling and liquidity
+parameters are illustrative assumptions.
+
+Adjusted-price estimates remain subject
+to market data provider limitations.
+
+The subsequent analysis must integrate
+macroeconomic research and investment
+judgement before establishing a final
+portfolio recommendation.

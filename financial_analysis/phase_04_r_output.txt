@@ -1,0 +1,109 @@
+HISTORICAL SECURITY STATISTICS
+    Mean_daily_pct Daily_variance_decimal Daily_volatility_pct
+FXE    0.019717760          2.0957259e-05           0.45779099
+GLD    0.118189219          1.0577138e-04           1.02845212
+SPY    0.086835909          9.3419193e-05           0.96653605
+USO    0.015614948          3.4797481e-04           1.86540830
+    Annual_volatility_pct
+FXE             7.2672067
+GLD            16.3261713
+SPY            15.3432841
+USO            29.6124387
+
+DAILY COVARIANCE MATRIX (DECIMAL UNITS)
+               FXE           GLD           SPY            USO
+FXE  2.0957259e-05 1.8976342e-05 2.9805863e-06 -2.9686050e-06
+GLD  1.8976342e-05 1.0577138e-04 8.0079807e-06  2.5851981e-05
+SPY  2.9805863e-06 8.0079807e-06 9.3419193e-05  3.4285332e-05
+USO -2.9686050e-06 2.5851981e-05 3.4285332e-05  3.4797481e-04
+
+CORRELATION MATRIX
+        FXE    GLD    SPY     USO
+FXE  1.0000 0.4031 0.0674 -0.0348
+GLD  0.4031 1.0000 0.0806  0.1348
+SPY  0.0674 0.0806 1.0000  0.1902
+USO -0.0348 0.1348 0.1902  1.0000
+
+Baseline
+Deployment: 15.5 million USD
+Cash weight: 14.1667 %
+Five-day volatility: 0.8274 %
+Full-sample daily volatility: 0.4799 %
+Annualised volatility: 7.6187 %
+Volatility headroom: 2.3813 pp
+Volatility mandate: COMPLIANT
+Matrix variance verification: PASSED
+
+Allocation_1
+Deployment: 18 million USD
+Cash weight: 10 %
+Five-day volatility: 0.8725 %
+Full-sample daily volatility: 0.4965 %
+Annualised volatility: 7.8816 %
+Volatility headroom: 2.1184 pp
+Volatility mandate: COMPLIANT
+Matrix variance verification: PASSED
+
+Allocation_2
+Deployment: 18 million USD
+Cash weight: 10 %
+Five-day volatility: 0.8746 %
+Full-sample daily volatility: 0.5111 %
+Annualised volatility: 8.113 %
+Volatility headroom: 1.887 pp
+Volatility mandate: COMPLIANT
+Matrix variance verification: PASSED
+
+Allocation_3
+Deployment: 18 million USD
+Cash weight: 10 %
+Five-day volatility: 0.8796 %
+Full-sample daily volatility: 0.5028 %
+Annualised volatility: 7.9816 %
+Volatility headroom: 2.0184 pp
+Volatility mandate: COMPLIANT
+Matrix variance verification: PASSED
+
+Minimum_deployment
+Deployment: 15 million USD
+Cash weight: 15 %
+Five-day volatility: 0.8185 %
+Full-sample daily volatility: 0.4711 %
+Annualised volatility: 7.4778 %
+Volatility headroom: 2.5222 pp
+Volatility mandate: COMPLIANT
+Matrix variance verification: PASSED
+
+WORST HISTORICAL TRADING DAYS
+
+Portfolio: Baseline
+Date: 2025-04-04
+Daily return: -2.4707 %
+
+Portfolio: Allocation_1
+Date: 2025-04-04
+Daily return: -2.6256 %
+
+HISTORICAL STRESS DATE: 2025-04-04
+
+Security returns (%)
+      FXE       GLD       SPY       USO
+-0.512321 -2.339226 -5.854299 -5.993082
+
+Portfolio: Baseline
+Profit/loss: -1.482442 million USD
+Post-shock NAV: 58.51756 million USD
+Portfolio return: -2.4707 %
+Post-shock weights (%)
+    FXE     GLD     SPY     USO    Cash
+32.3025 25.0337 16.8929 11.2453 14.5256
+Mandate breaches: GLD
+
+Portfolio: Allocation_1
+Profit/loss: -1.57538 million USD
+Post-shock NAV: 58.42462 million USD
+Portfolio return: -2.6256 %
+Post-shock weights (%)
+    FXE     GLD     SPY     USO    Cash
+34.0568 25.0735 19.3369 11.2632 10.2696
+Mandate breaches: GLD
