@@ -147,6 +147,28 @@ The results demonstrate the importance of evaluating
 cash availability, security-level liquidity and
 concentration restrictions simultaneously.
 
+### Phase 03 — Constrained Capital Allocation
+
+- Formulated the capital deployment problem using
+  linear programming.
+- Established a unique baseline maximum-deployment
+  allocation of USD 15.5 million.
+- Identified binding liquidity, concentration and
+  cash constraints.
+- Implemented a reusable Python optimisation model
+  using SciPy.
+- Verified six synthetic financial scenarios.
+- Demonstrated the existence of alternative optimal
+  allocations with different portfolio exposures.
+- Established that increasing investor subscriptions
+  from USD 20 million to USD 25 million creates a
+  USD 2.5 million deployment shortfall under normal
+  three-day liquidity conditions.
+
+The optimisation model evaluates deployment capacity,
+rather than expected returns or risk-adjusted
+investment performance.
+
 ### Supporting Analysis
 
 - [Investor Capital and Fund Accounting](financial_analysis/fund_accounting.md)
@@ -164,6 +186,16 @@ concentration restrictions simultaneously.
 - [Mathematical Exercise 02](mathematical_appendix/exercise_02.md)
 
 - [Mathematical Exercise 03](mathematical_appendix/exercise_03.md)
+
+- [Constrained Capital Allocation](financial_analysis/constrained_capital_allocation.md)
+
+- [Exercise 04 — Linear Programming Formulation](mathematical_appendix/exercise_04.md)
+
+- [Exercise 05 — Manual Optimisation](mathematical_appendix/exercise_05.md)
+
+- [Python Capital Allocation Model](python/capital_allocation.py)
+
+- [Computational Scenario Results](financial_analysis/phase_03_solver_output.txt)
 
 Additional research documents will be incorporated
 as the study progresses.

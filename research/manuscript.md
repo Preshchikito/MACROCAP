@@ -429,3 +429,138 @@ optimisation model.
 All results remain conditional on synthetic
 inputs, constant security prices, zero transaction
 costs and the simplified purchase-only framework.
+
+## 5.8 Linear Programming Formulation
+
+The capital deployment problem was formulated as a
+linear programming model in which the decision
+variables represent additional purchases of FXE,
+GLD, SPY and USO.
+
+The objective function is:
+
+Maximise D = x1 + x2 + x3 + x4
+
+Under the baseline USD 20 million subscription
+scenario, the individual purchase constraints are:
+
+0 ≤ x1 ≤ 3.00
+
+0 ≤ x2 ≤ 5.00
+
+0 ≤ x3 ≤ 4.50
+
+0 ≤ x4 ≤ 3.00
+
+The aggregate cash constraint is:
+
+15 ≤ x1 + x2 + x3 + x4 ≤ 18
+
+The manual solution establishes maximum feasible
+deployment of USD 15.5 million.
+
+The objective measures capital deployment capacity
+rather than expected investment performance.
+
+## 5.9 Binding Constraints and Alternative Optimal Solutions
+
+Constraint slack was calculated to identify the
+restrictions that limit additional capital deployment.
+
+Under normal three-day execution conditions,
+liquidity constraints for FXE, SPY and USO are
+binding, while GLD is restricted by its concentration
+limit.
+
+All four securities reach their effective purchase
+capacities, producing a unique maximum-deployment
+allocation.
+
+Under stressed five-day execution conditions,
+aggregate effective capacity increases to USD 19
+million, while the minimum cash reserve restricts
+total purchases to USD 18 million.
+
+Multiple allocations can therefore achieve the same
+objective function value while generating different
+portfolio exposures.
+
+This finding establishes the need to distinguish
+mathematical allocation efficiency from investment
+desirability.
+
+## 5.10 Computational Implementation and Verification
+
+The manual mathematical formulation was implemented
+in Python using scipy.optimize.linprog.
+
+The implementation calculates security purchase
+boundaries, cash constraints, allocation feasibility
+and constraint slack.
+
+A reusable function enables evaluation across
+alternative subscription amounts, execution horizons
+and liquidity conditions.
+
+Six synthetic scenarios were evaluated.
+
+| Subscription | Execution Days | Liquidity Shock | Required Deployment | Deployment Capacity | Shortfall |
+|---|---:|---:|---:|---:|---:|
+| 20 | 3 | 0% | 15.00 | 15.50 | 0.00 |
+| 20 | 3 | 20% | 15.00 | 13.40 | 1.60 |
+| 20 | 4 | 20% | 15.00 | 16.20 | 0.00 |
+| 20 | 5 | 20% | 15.00 | 18.00 | 0.00 |
+| 10 | 3 | 0% | 6.50 | 9.00 | 0.00 |
+| 25 | 3 | 0% | 19.25 | 16.75 | 2.50 |
+
+All monetary figures are expressed in USD millions.
+
+The computational results agreed with the mathematical
+benchmarks. The solver correctly identified infeasible
+allocation problems when deployment capacity was
+insufficient to satisfy the cash mandate.
+
+## 5.11 Investor Subscription Sensitivity
+
+The scenario analysis demonstrates that additional
+investor subscriptions do not necessarily translate
+into proportionate increases in deployable capital.
+
+Under normal three-day liquidity conditions,
+increasing the subscription from USD 20 million to
+USD 25 million increases minimum required deployment
+by USD 4.25 million.
+
+However, effective purchase capacity increases by
+only USD 1.25 million.
+
+Consequently, the initial USD 0.50 million capacity
+cushion becomes a USD 2.50 million deployment
+shortfall.
+
+This illustrates how investor capital growth can
+exceed the fund's ability to execute additional
+investments within existing restrictions.
+
+Potential management responses include subscription
+restrictions, staged capital inflows and permitted
+execution-horizon extensions.
+
+These findings are conditional on the synthetic
+financial and liquidity assumptions employed in
+the analysis.
+
+## 5.12 Transition to Portfolio Risk Analysis
+
+The constrained allocation model establishes
+whether proposed purchases are financially and
+operationally feasible under specified assumptions.
+
+It does not determine whether the resulting portfolio
+has an acceptable volatility profile or whether the
+individual securities offer attractive investment
+opportunities.
+
+The subsequent analysis therefore introduces
+portfolio covariance, correlation, volatility and
+stress testing to evaluate mandate resilience.

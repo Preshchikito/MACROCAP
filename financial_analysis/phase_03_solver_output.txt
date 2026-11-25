@@ -1,0 +1,142 @@
+﻿
+=============================================
+A - Normal liquidity
+=============================================
+Subscription: $20.00m
+NAV: $60.00m
+Available cash: $24.00m
+Execution horizon: 3 days
+Liquidity shock: 0%
+Minimum deployment: $15.00m
+Combined capacity: $15.50m
+Maximum deployable amount: $15.50m
+Deployment shortfall: $0.00m
+Status: FEASIBLE
+FXE purchase: $3.00m
+GLD purchase: $5.00m
+SPY purchase: $4.50m
+USO purchase: $3.00m
+Total deployment: $15.50m
+Remaining cash: $8.50m
+Cash weight: 14.17%
+Constraint slack:
+FXE: Liquidity $0.00m, Concentration $5.00m
+GLD: Liquidity $2.50m, Concentration $0.00m
+SPY: Liquidity $0.00m, Concentration $1.50m
+USO: Liquidity $0.00m, Concentration $2.00m
+Minimum cash slack: $2.50m
+Maximum cash slack: $0.50m
+
+=============================================
+B - Stressed liquidity
+=============================================
+Subscription: $20.00m
+NAV: $60.00m
+Available cash: $24.00m
+Execution horizon: 3 days
+Liquidity shock: 20%
+Minimum deployment: $15.00m
+Combined capacity: $13.40m
+Maximum deployable amount: $13.40m
+Deployment shortfall: $1.60m
+Status: INFEASIBLE
+No fully compliant allocation exists.
+
+=============================================
+C - Extended horizon
+=============================================
+Subscription: $20.00m
+NAV: $60.00m
+Available cash: $24.00m
+Execution horizon: 4 days
+Liquidity shock: 20%
+Minimum deployment: $15.00m
+Combined capacity: $16.20m
+Maximum deployable amount: $16.20m
+Deployment shortfall: $0.00m
+Status: FEASIBLE
+FXE purchase: $3.20m
+GLD purchase: $5.00m
+SPY purchase: $4.80m
+USO purchase: $3.20m
+Total deployment: $16.20m
+Remaining cash: $7.80m
+Cash weight: 13.00%
+Constraint slack:
+FXE: Liquidity $0.00m, Concentration $4.80m
+GLD: Liquidity $3.00m, Concentration $0.00m
+SPY: Liquidity $0.00m, Concentration $1.20m
+USO: Liquidity $0.00m, Concentration $1.80m
+Minimum cash slack: $1.80m
+Maximum cash slack: $1.20m
+
+=============================================
+D - Extended horizon
+=============================================
+Subscription: $20.00m
+NAV: $60.00m
+Available cash: $24.00m
+Execution horizon: 5 days
+Liquidity shock: 20%
+Minimum deployment: $15.00m
+Combined capacity: $19.00m
+Maximum deployable amount: $18.00m
+Deployment shortfall: $0.00m
+Status: FEASIBLE
+FXE purchase: $4.00m
+GLD purchase: $4.00m
+SPY purchase: $6.00m
+USO purchase: $4.00m
+Total deployment: $18.00m
+Remaining cash: $6.00m
+Cash weight: 10.00%
+Constraint slack:
+FXE: Liquidity $0.00m, Concentration $4.00m
+GLD: Liquidity $6.00m, Concentration $1.00m
+SPY: Liquidity $0.00m, Concentration $0.00m
+USO: Liquidity $0.00m, Concentration $1.00m
+Minimum cash slack: $0.00m
+Maximum cash slack: $3.00m
+
+=============================================
+E - Smaller subscription
+=============================================
+Subscription: $10.00m
+NAV: $50.00m
+Available cash: $14.00m
+Execution horizon: 3 days
+Liquidity shock: 0%
+Minimum deployment: $6.50m
+Combined capacity: $12.50m
+Maximum deployable amount: $9.00m
+Deployment shortfall: $0.00m
+Status: FEASIBLE
+FXE purchase: $0.00m
+GLD purchase: $2.00m
+SPY purchase: $4.00m
+USO purchase: $3.00m
+Total deployment: $9.00m
+Remaining cash: $5.00m
+Cash weight: 10.00%
+Constraint slack:
+FXE: Liquidity $3.00m, Concentration $4.00m
+GLD: Liquidity $5.50m, Concentration $0.50m
+SPY: Liquidity $0.50m, Concentration $0.00m
+USO: Liquidity $0.00m, Concentration $0.50m
+Minimum cash slack: $0.00m
+Maximum cash slack: $2.50m
+
+=============================================
+F - Larger subscription
+=============================================
+Subscription: $25.00m
+NAV: $65.00m
+Available cash: $29.00m
+Execution horizon: 3 days
+Liquidity shock: 0%
+Minimum deployment: $19.25m
+Combined capacity: $16.75m
+Maximum deployable amount: $16.75m
+Deployment shortfall: $2.50m
+Status: INFEASIBLE
+No fully compliant allocation exists.
