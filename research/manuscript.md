@@ -1,4 +1,3 @@
-
 # MACROCAP
 
 ## A Quantitative Capital-Capacity, Liquidity and Mandate-Resilience Engine for Discretionary Macro Funds
