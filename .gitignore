@@ -1,0 +1,30 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Editor settings
+.vscode/
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Previous Excel implementation
+financial_model/
+
+# Historical data pending redistribution review
+data/historical/
