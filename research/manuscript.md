@@ -99,3 +99,155 @@ A central distinction is made between capital deployment capacity and investment
 Capital deployment capacity concerns the financial feasibility of proposed allocations. Investment desirability concerns whether those allocations are justified by the available economic, statistical and security-specific evidence.
 
 The distinction provides the foundation for the portfolio recommendations developed in the later stages of the research.
+
+---
+
+# Chapter 4 — Investor Capital and Fund Accounting
+
+## 4.1 Initial Portfolio Structure
+
+The hypothetical discretionary global macro fund
+commences with a net asset value of USD 40 million.
+
+| Asset | Market Value (USD m) | Portfolio Weight |
+|---|---:|---:|
+| FXE | 16 | 40% |
+| GLD | 10 | 25% |
+| SPY | 6 | 15% |
+| USO | 4 | 10% |
+| Cash | 4 | 10% |
+| Total | 40 | 100% |
+
+The fund operates under a long-only, unleveraged
+portfolio framework with a minimum cash weight of
+10% and a maximum cash weight of 15%.
+
+## 4.2 Investor Capital Flow Modelling
+
+Investor subscriptions and redemptions are examined
+across five independent synthetic financial scenarios.
+
+Net capital flow = Subscriptions - Redemptions
+
+Adjusted NAV = Initial NAV + Net capital flow
+
+Implied cash = Initial cash + Net capital flow
+
+The analysis assumes immediate settlement, constant
+security prices during investor capital flows and
+zero transaction costs.
+
+| Scenario | Subscription | Redemption | Adjusted NAV | Implied Cash | Cash Weight |
+|---|---:|---:|---:|---:|---:|
+| A | 6 | 1 | 45 | 9 | 20.00% |
+| B | 20 | 0 | 60 | 24 | 40.00% |
+| C | 1 | 3 | 38 | 2 | 5.26% |
+| D | 0 | 6 | 34 | -2 | -5.88% |
+| E | 5 | 5 | 40 | 4 | 10.00% |
+
+All monetary figures are expressed in USD millions.
+
+Scenario D produces a funding shortfall of USD 2
+million. However, settling the redemption alone
+would leave the fund with no cash reserves.
+
+Restoring the minimum cash requirement necessitates
+total securities liquidation of USD 5.4 million.
+
+## 4.3 Mathematical Formulation of the Cash Mandate
+
+Let V represent adjusted portfolio NAV, C represent
+implied cash and D represent net capital deployment.
+
+Positive D indicates net securities purchases,
+while negative D indicates net securities sales.
+
+Final cash = C - D
+
+Cash mandate constraint:
+
+0.10 × V ≤ C - D ≤ 0.15 × V
+
+Rearranging:
+
+C - 0.15 × V ≤ D ≤ C - 0.10 × V
+
+The resulting inequality defines the feasible
+deployment region under the cash mandate alone.
+
+| Scenario | Lower Boundary (USD m) | Upper Boundary (USD m) |
+|---|---:|---:|
+| A | 2.25 | 4.50 |
+| B | 15.00 | 18.00 |
+| C | -3.70 | -1.80 |
+| D | -7.10 | -5.40 |
+| E | -2.00 | 0.00 |
+
+The results demonstrate that investor capital flows
+can generate mandatory securities purchases,
+mandatory liquidation or no required portfolio
+adjustment.
+
+## 4.4 Market-Induced Portfolio Weight Drift
+
+A hypothetical market shock is applied to Scenario B
+following an illustrative USD 15 million deployment.
+
+| Financial Measure | Before Shock | After Shock | After Correction |
+|---|---:|---:|---:|
+| Securities value (USD m) | 51.00 | 47.40 | 47.94 |
+| Cash (USD m) | 9.00 | 9.00 | 8.46 |
+| NAV (USD m) | 60.00 | 56.40 | 56.40 |
+| Cash weight | 15.00% | 15.96% | 15.00% |
+
+The simulated market movements generate a portfolio
+loss of USD 3.6 million, equivalent to a portfolio
+return of -6%.
+
+Although the cash balance remains unchanged, the
+decline in NAV increases the cash weight beyond
+the maximum permitted threshold.
+
+The revised feasible deployment region is:
+
+0.54 ≤ D ≤ 3.36
+
+A minimum securities purchase of USD 540,000 restores
+cash mandate compliance.
+
+The transaction does not reverse the existing
+investment loss.
+
+## 4.5 Discussion of Findings
+
+The findings distinguish three separate financial
+management objectives:
+
+- Settlement of investor capital flows.
+- Maintenance of portfolio mandate compliance.
+- Generation of investment returns.
+
+Satisfying one objective does not necessarily
+satisfy the others.
+
+Cash mandate compliance establishes a necessary
+financial condition for capital deployment but does
+not determine whether a proposed security allocation
+is desirable or feasible under additional constraints.
+
+## 4.6 Model Limitations
+
+The analysis uses synthetic capital flows,
+hypothetical security returns and a simplified
+fund structure.
+
+Transaction costs, settlement delays, market impact,
+investment income and other operational liabilities
+are excluded.
+
+The illustrative securities allocation is not an
+investment recommendation.
+
+Subsequent chapters incorporate additional
+constraints to evaluate capital deployment capacity
+and portfolio resilience more comprehensively.

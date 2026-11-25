@@ -90,23 +90,40 @@ from historical market observations.
 | 07 | Research and Reporting Technology |
 | 08 | Investment Research and PM Recommendations |
 
-## Preliminary Financial Findings
+## Key Research Findings
 
-Under the initial synthetic investor capital scenario:
+### Phase 01 — Investor Capital and Fund Accounting
 
-| Financial Measure | Result |
-|---|---:|
-| Initial portfolio NAV | USD 40.00 million |
-| Net investor capital inflow | USD 5.00 million |
-| Adjusted portfolio NAV | USD 45.00 million |
-| Available cash | USD 9.00 million |
-| Minimum required deployment | USD 2.25 million |
-| Maximum cash-based deployment | USD 4.50 million |
+Five synthetic investor capital flow scenarios
+were evaluated under a 10%–15% cash mandate.
 
-These preliminary findings consider the cash mandate
-alone. Additional liquidity, concentration and
-portfolio risk constraints will be examined in
-subsequent research phases.
+| Scenario | Adjusted NAV | Feasible Net Deployment |
+|---|---:|---:|
+| Moderate inflow | USD 45m | USD 2.25m to USD 4.50m |
+| Large inflow | USD 60m | USD 15.00m to USD 18.00m |
+| Net outflow | USD 38m | -USD 3.70m to -USD 1.80m |
+| Redemption pressure | USD 34m | -USD 7.10m to -USD 5.40m |
+| Balanced flows | USD 40m | -USD 2.00m to USD 0.00m |
+
+Negative net deployment represents securities
+liquidation.
+
+A separate hypothetical market shock generated
+a portfolio return of -6%, increasing the cash
+weight from 15.00% to 15.96%.
+
+A minimum corrective securities purchase of
+USD 540,000 restored cash mandate compliance.
+
+These findings establish financial feasibility
+under the cash mandate alone. Additional market
+liquidity, concentration and risk constraints
+will be incorporated in subsequent phases.
+
+### Supporting Analysis
+
+- [Investor Capital and Fund Accounting](financial_analysis/fund_accounting.md)
+- [Academic Research Manuscript](research/manuscript.md)
 
 ## Research Documentation
 
@@ -131,7 +148,11 @@ desirability of proposed allocations.
 
 ## Research Status
 
-Research in progress.
+Phase 01 — Investor Capital and Fund Accounting:
+Analysis completed.
+
+Phase 02 — Capital Capacity and Liquidity:
+Pending.
 
 ## Research Disclaimer
 
