@@ -251,3 +251,181 @@ investment recommendation.
 Subsequent chapters incorporate additional
 constraints to evaluate capital deployment capacity
 and portfolio resilience more comprehensively.
+
+# Chapter 5 — Capital Capacity and Constrained Allocation
+
+## 5.1 Market Liquidity Framework
+
+The deployment of additional investor capital is
+restricted by the fund's ability to execute securities
+transactions within an acceptable trading horizon.
+
+Market liquidity capacity is estimated using average
+daily dollar trading volume, maximum participation
+rates and the permitted execution horizon.
+
+Liquidity capacity = ADV × Participation rate × Trading days
+
+The study adopts synthetic liquidity assumptions
+and a maximum participation rate of 5%.
+
+| Security | ADV (USD m) | Daily Capacity (USD m) | Three-Day Capacity (USD m) |
+|---|---:|---:|---:|
+| FXE | 20 | 1.00 | 3.00 |
+| GLD | 50 | 2.50 | 7.50 |
+| SPY | 30 | 1.50 | 4.50 |
+| USO | 20 | 1.00 | 3.00 |
+| Total | 120 | 6.00 | 18.00 |
+
+The fund requires minimum capital deployment of
+USD 15 million following a USD 20 million subscription.
+
+A two-day execution horizon supports aggregate
+liquidity capacity of USD 12 million, resulting
+in a deployment shortfall of USD 3 million.
+
+A three-day execution horizon restores aggregate
+feasibility under the cash and liquidity constraints.
+
+## 5.2 Security-Level Execution Constraints
+
+Aggregate liquidity capacity does not guarantee
+the feasibility of individual security allocations.
+
+The illustrative allocation introduced in Chapter 4
+includes a USD 5 million FXE purchase.
+
+Given its estimated daily liquidity capacity of
+USD 1 million, this purchase requires five trading
+days under the specified participation limit.
+
+The proposed purchase therefore exceeds the
+three-day liquidity restriction by USD 2 million.
+
+This finding illustrates the importance of
+incorporating individual security constraints
+rather than relying exclusively on aggregate capacity.
+
+## 5.3 Portfolio Concentration Framework
+
+The concentration mandate restricts the maximum
+permitted exposure to each individual security.
+
+Concentration headroom =
+(NAV × Maximum permitted weight) - Existing holding
+
+| Security | Maximum Weight | Headroom (USD m) |
+|---|---:|---:|
+| FXE | 40% | 8 |
+| GLD | 25% | 5 |
+| SPY | 20% | 6 |
+| USO | 15% | 5 |
+
+The investor subscription increases concentration
+headroom through an increase in portfolio NAV,
+assuming existing security values remain unchanged.
+
+However, security allocations satisfying market
+liquidity constraints may still violate the
+specified concentration restrictions.
+
+## 5.4 Combined Capital Deployment Capacity
+
+Effective security-level purchase capacity is
+determined by the more restrictive of the liquidity
+and concentration constraints.
+
+Effective capacity =
+min(Liquidity capacity, Concentration headroom)
+
+| Security | Liquidity Capacity | Concentration Headroom | Effective Capacity |
+|---|---:|---:|---:|
+| FXE | 3.00 | 8.00 | 3.00 |
+| GLD | 7.50 | 5.00 | 5.00 |
+| SPY | 4.50 | 6.00 | 4.50 |
+| USO | 3.00 | 5.00 | 3.00 |
+| Total | 18.00 | 24.00 | 15.50 |
+
+All monetary figures are expressed in USD millions.
+
+The combined effective capacity is USD 15.5 million.
+
+Incorporating the minimum and maximum cash requirements
+produces the following feasible deployment region:
+
+15.00 ≤ D ≤ 15.50
+
+The fund retains aggregate deployment flexibility
+of only USD 500,000.
+
+## 5.5 Illustrative Feasible Allocation
+
+| Asset | Additional Purchase (USD m) | Final Holding (USD m) | Final Weight |
+|---|---:|---:|---:|
+| FXE | 3.00 | 19.00 | 31.67% |
+| GLD | 5.00 | 15.00 | 25.00% |
+| SPY | 4.50 | 10.50 | 17.50% |
+| USO | 2.50 | 6.50 | 10.83% |
+| Cash | | 9.00 | 15.00% |
+| Total | 15.00 | 60.00 | 100.00% |
+
+The allocation satisfies the specified cash, liquidity
+and concentration constraints.
+
+However, the allocation has not been evaluated
+against portfolio risk restrictions or the
+investment merits of the underlying securities.
+
+It therefore represents a feasible allocation
+rather than an investment recommendation.
+
+## 5.6 Liquidity Sensitivity Analysis
+
+A hypothetical 20% reduction in average daily
+dollar trading volume is applied across all
+four securities.
+
+Under the original three-day execution horizon,
+combined effective purchase capacity declines
+from USD 15.5 million to USD 13.4 million.
+
+This produces a deployment shortfall of
+USD 1.6 million.
+
+| Scenario | Maximum Deployment (USD m) | Shortfall (USD m) | Status |
+|---|---:|---:|---|
+| Normal - 3 days | 15.50 | 0.00 | Feasible |
+| Stressed - 3 days | 13.40 | 1.60 | Infeasible |
+| Stressed - 4 days | 16.20 | 0.00 | Feasible |
+| Stressed - 5 days | 18.00 | 0.00 | Feasible |
+
+Extending the execution horizon to four trading
+days restores feasibility, assuming the extension
+is permitted under the fund's mandate.
+
+Under a five-day execution horizon, effective
+purchase capacity reaches USD 19 million.
+However, the minimum cash requirement limits
+capital deployment to USD 18 million.
+
+## 5.7 Financial Implications
+
+The findings demonstrate that capital deployment
+capacity is jointly determined by available cash,
+market liquidity and portfolio concentration.
+
+Deteriorating market liquidity may threaten
+mandate compliance even when NAV and available
+cash remain unchanged.
+
+Extending execution horizons may restore
+feasibility but introduces additional exposure
+to market price movements.
+
+The analysis provides a manual mathematical
+benchmark for the subsequent constrained
+optimisation model.
+
+All results remain conditional on synthetic
+inputs, constant security prices, zero transaction
+costs and the simplified purchase-only framework.

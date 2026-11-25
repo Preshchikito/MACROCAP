@@ -120,15 +120,50 @@ under the cash mandate alone. Additional market
 liquidity, concentration and risk constraints
 will be incorporated in subsequent phases.
 
+### Phase 02 — Capital Capacity and Liquidity
+
+The introduction of market liquidity and portfolio
+concentration constraints reduces maximum feasible
+deployment from USD 18 million to USD 15.5 million.
+
+The resulting feasible deployment range is
+USD 15 million to USD 15.5 million.
+
+| Execution Scenario | Maximum Deployment | Feasibility |
+|---|---:|---|
+| Normal - 3 days | USD 15.50m | Feasible |
+| Stressed - 3 days | USD 13.40m | Infeasible |
+| Stressed - 4 days | USD 16.20m | Feasible |
+| Stressed - 5 days | USD 18.00m | Feasible |
+
+A hypothetical 20% decline in market trading volume
+creates a deployment shortfall of USD 1.6 million
+under the baseline three-day execution horizon.
+
+Extending the execution horizon to four trading days
+restores feasibility under the specified assumptions.
+
+The results demonstrate the importance of evaluating
+cash availability, security-level liquidity and
+concentration restrictions simultaneously.
+
 ### Supporting Analysis
 
 - [Investor Capital and Fund Accounting](financial_analysis/fund_accounting.md)
+
 - [Academic Research Manuscript](research/manuscript.md)
+
+- [Capital Capacity and Liquidity Analysis](financial_analysis/capital_capacity_liquidity.md)
 
 ## Research Documentation
 
 - [Research Baseline](PROJECT_BASELINE.md)
+
 - [Mathematical Exercise 01](mathematical_appendix/exercise_01.md)
+
+- [Mathematical Exercise 02](mathematical_appendix/exercise_02.md)
+
+- [Mathematical Exercise 03](mathematical_appendix/exercise_03.md)
 
 Additional research documents will be incorporated
 as the study progresses.
@@ -149,9 +184,12 @@ desirability of proposed allocations.
 ## Research Status
 
 Phase 01 — Investor Capital and Fund Accounting:
-Analysis completed.
+Completed.
 
 Phase 02 — Capital Capacity and Liquidity:
+Analysis completed.
+
+Phase 03 — Constrained Capital Allocation:
 Pending.
 
 ## Research Disclaimer
