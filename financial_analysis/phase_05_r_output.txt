@@ -1,0 +1,451 @@
+
+HISTORICAL DATA
+[1] 752   4
+[1] "2023-01-03" "2025-12-31"
+
+FIVE-DAY REGRESSIONS
+
+Call:
+lm(formula = GLD ~ FXE, data = sample_returns)
+
+Residuals:
+      1       2       3       4       5
+ 1.0393  0.2322 -1.3863  0.7940 -0.6792
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)   0.4955     0.5269   0.940    0.416
+FXE           0.4951     0.5410   0.915    0.428
+
+Residual standard error: 1.176 on 3 degrees of freedom
+Multiple R-squared:  0.2182,	Adjusted R-squared:  -0.04235
+F-statistic: 0.8375 on 1 and 3 DF,  p-value: 0.4276
+
+
+Call:
+lm(formula = GLD ~ SPY, data = sample_returns)
+
+Residuals:
+       1        2        3        4        5
+ 0.85665  0.04488 -0.67251 -0.19344 -0.03557
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)   0.3036     0.2945   1.031   0.3784
+SPY           0.7677     0.2431   3.158   0.0509 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.6395 on 3 degrees of freedom
+Multiple R-squared:  0.7688,	Adjusted R-squared:  0.6917
+F-statistic: 9.974 on 1 and 3 DF,  p-value: 0.05095
+
+                   5 %     95 %
+(Intercept) -0.7444163 1.735403
+FXE         -0.7781081 1.768334
+                2.5 %   97.5 %
+(Intercept) -1.181233 2.172219
+FXE         -1.226660 2.216886
+                0.5 %   99.5 %
+(Intercept) -2.581889 3.572875
+FXE         -2.664947 3.655173
+                   5 %      95 %
+(Intercept) -0.3894549 0.9966865
+SPY          0.1956280 1.3398331
+                  2.5 %   97.5 %
+(Intercept) -0.63362164 1.240853
+SPY         -0.00592199 1.541383
+                 0.5 %   99.5 %
+(Intercept) -1.4165448 2.023776
+SPY         -0.6521942 2.187655
+[1] 0
+[1] 2.775558e-16
+[1] 4.147517
+[1] 1.226812
+[1] 0.2182388
+[1] 0.7687595
+
+Manual slope reconciliation: PASSED
+
+FULL HISTORICAL REGRESSIONS
+
+Call:
+lm(formula = GLD ~ FXE, data = full_returns)
+
+Residuals:
+    Min      1Q  Median      3Q     Max
+-6.2069 -0.4825 -0.0090  0.4993  3.7753
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)  0.10034    0.03438   2.919  0.00362 **
+FXE          0.90548    0.07507  12.061  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.9418 on 750 degrees of freedom
+Multiple R-squared:  0.1625,	Adjusted R-squared:  0.1613
+F-statistic: 145.5 on 1 and 750 DF,  p-value: < 2.2e-16
+
+
+Call:
+lm(formula = GLD ~ SPY, data = full_returns)
+
+Residuals:
+    Min      1Q  Median      3Q     Max
+-6.5375 -0.5611 -0.0041  0.5887  3.4403
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)  0.11075    0.03756   2.949  0.00329 **
+SPY          0.08572    0.03873   2.213  0.02717 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.026 on 750 degrees of freedom
+Multiple R-squared:  0.00649,	Adjusted R-squared:  0.005165
+F-statistic: 4.899 on 1 and 750 DF,  p-value: 0.02717
+
+
+Call:
+lm(formula = USO ~ SPY, data = full_returns)
+
+Residuals:
+    Min      1Q  Median      3Q     Max
+-8.4189 -1.1494  0.0108  1.2169  7.3153
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept) -0.01625    0.06710  -0.242    0.809
+SPY          0.36701    0.06919   5.305 1.49e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.833 on 750 degrees of freedom
+Multiple R-squared:  0.03616,	Adjusted R-squared:  0.03488
+F-statistic: 28.14 on 1 and 750 DF,  p-value: 1.488e-07
+
+
+Call:
+lm(formula = SPY ~ FXE, data = full_returns)
+
+Residuals:
+    Min      1Q  Median      3Q     Max
+-5.8655 -0.4326  0.0171  0.5009 10.4390
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)  0.08403    0.03522   2.386   0.0173 *
+FXE          0.14222    0.07692   1.849   0.0649 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.965 on 750 degrees of freedom
+Multiple R-squared:  0.004538,	Adjusted R-squared:  0.00321
+F-statistic: 3.419 on 1 and 750 DF,  p-value: 0.06485
+
+                 2.5 %    97.5 %
+(Intercept) 0.03284791 0.1678225
+FXE         0.75809747 1.0528590
+                 2.5 %    97.5 %
+(Intercept) 0.03701490 0.1844762
+SPY         0.00969338 0.1617485
+                2.5 %    97.5 %
+(Intercept) -0.147975 0.1154665
+SPY          0.231181 0.5028294
+                   2.5 %    97.5 %
+(Intercept)  0.014886190 0.1531770
+FXE         -0.008779654 0.2932239
+
+DIAGNOSTICS: GLD ON FXE
+Breusch-Pagan p-value: 0.1360828
+Residual Ljung-Box p-value: 0.6767134
+Squared residual Ljung-Box p-value: 6.164432e-10
+Shapiro-Wilk p-value: 9.485692e-13
+
+DIAGNOSTICS: GLD ON SPY
+Breusch-Pagan p-value: 0.7236432
+Residual Ljung-Box p-value: 0.6622337
+Squared residual Ljung-Box p-value: 8.881784e-16
+Shapiro-Wilk p-value: 6.374245e-11
+
+DIAGNOSTICS: USO ON SPY
+Breusch-Pagan p-value: 0.1509121
+Residual Ljung-Box p-value: 0.06211883
+Squared residual Ljung-Box p-value: 2.42228e-08
+Shapiro-Wilk p-value: 0.001777684
+
+DIAGNOSTICS: SPY ON FXE
+Breusch-Pagan p-value: 0.3320464
+Residual Ljung-Box p-value: 0.05575048
+Squared residual Ljung-Box p-value: 0
+Shapiro-Wilk p-value: 1.973247e-24
+
+ROBUST INFERENCE: GLD ON FXE
+
+z test of coefficients:
+
+            Estimate Std. Error z value  Pr(>|z|)
+(Intercept) 0.100335   0.032937  3.0463  0.002317 **
+FXE         0.905478   0.094439  9.5879 < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.9054782
+R-squared: 0.162451
+Robust slope SE: 0.09443928
+Robust p-value: 8.986076e-22
+Robust 95% slope CI: 0.7203806 1.090576
+
+ROBUST INFERENCE: GLD ON SPY
+
+z test of coefficients:
+
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.110746   0.036031  3.0736 0.002115 **
+SPY         0.085721   0.065314  1.3124 0.189370
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.08572094
+R-squared: 0.006489956
+Robust slope SE: 0.06531398
+Robust p-value: 0.1893704
+Robust 95% slope CI: -0.04229211 0.213734
+
+ROBUST INFERENCE: USO ON SPY
+
+z test of coefficients:
+
+             Estimate Std. Error z value Pr(>|z|)
+(Intercept) -0.016254   0.069193 -0.2349  0.81428
+SPY          0.367005   0.127339  2.8821  0.00395 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.3670052
+R-squared: 0.03616036
+Robust slope SE: 0.1273393
+Robust p-value: 0.003950284
+Robust 95% slope CI: 0.1174248 0.6165857
+
+ROBUST INFERENCE: SPY ON FXE
+
+z test of coefficients:
+
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.084032   0.031444  2.6724  0.00753 **
+FXE         0.142222   0.131354  1.0827  0.27892
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.1422221
+R-squared: 0.004537669
+Robust slope SE: 0.1313536
+Robust p-value: 0.2789228
+Robust 95% slope CI: -0.1152262 0.3996705
+
+INFLUENTIAL OBSERVATION ANALYSIS
+Observation: 569
+Date: 2025-04-09
+Cook's distance: 0.7515968
+           FXE      GLD      SPY      USO
+569 -0.1483208 3.699125 10.50195 6.694035
+Original slope: 0.08572094
+Reduced-sample slope: 0.03844182
+Reduced-sample observations: 751
+Reduced-sample R-squared: 0.001121249
+Percentage reduction in slope: 55.15469
+
+ANNUAL OBSERVATION COUNTS
+years
+2023 2024 2025
+ 250  252  250
+
+2023: GLD ON FXE
+
+z test of coefficients:
+
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.035148   0.048238  0.7286   0.4662
+FXE         0.802304   0.108109  7.4212 1.16e-13 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.8023041
+R-squared: 0.2131602
+Robust slope SE: 0.1081093
+Robust p-value: 1.160385e-13
+Robust 95% slope CI: 0.5904137 1.014195
+
+2023: GLD ON SPY
+
+z test of coefficients:
+
+             Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.0511763  0.0581452  0.8801   0.3788
+SPY         0.0017154  0.0971634  0.0177   0.9859
+
+Slope: 0.001715423
+R-squared: 2.805045e-06
+Robust slope SE: 0.09716336
+Robust p-value: 0.9859141
+Robust 95% slope CI: -0.1887213 0.1921521
+
+2023: USO ON SPY
+
+z test of coefficients:
+
+             Estimate Std. Error z value Pr(>|z|)
+(Intercept) -0.039423   0.124655 -0.3163 0.751808
+SPY          0.399826   0.147329  2.7138 0.006651 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.3998265
+R-squared: 0.02798611
+Robust slope SE: 0.1473291
+Robust p-value: 0.006650963
+Robust 95% slope CI: 0.1110668 0.6885861
+
+2023: SPY ON FXE
+
+z test of coefficients:
+
+            Estimate Std. Error z value  Pr(>|z|)
+(Intercept) 0.085801   0.046381  1.8499   0.06432 .
+FXE         0.526176   0.093901  5.6035 2.101e-08 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.5261756
+R-squared: 0.09618156
+Robust slope SE: 0.09390119
+Robust p-value: 2.10063e-08
+Robust 95% slope CI: 0.3421326 0.7102185
+
+2024: GLD ON FXE
+
+z test of coefficients:
+
+            Estimate Std. Error z value  Pr(>|z|)
+(Intercept) 0.113045   0.050682  2.2305   0.02572 *
+FXE         0.907868   0.220552  4.1163 3.849e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.9078685
+R-squared: 0.1286935
+Robust slope SE: 0.220552
+Robust p-value: 3.849263e-05
+Robust 95% slope CI: 0.4755944 1.340143
+
+2024: GLD ON SPY
+
+z test of coefficients:
+
+            Estimate Std. Error z value  Pr(>|z|)
+(Intercept) 0.069270   0.054433  1.2726 0.2031706
+SPY         0.317604   0.082778  3.8368 0.0001246 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.3176045
+R-squared: 0.07069623
+Robust slope SE: 0.08277777
+Robust p-value: 0.0001246314
+Robust 95% slope CI: 0.155363 0.4798459
+
+2024: USO ON SPY
+
+z test of coefficients:
+
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.056419   0.104299  0.5409   0.5886
+SPY         0.082559   0.162544  0.5079   0.6115
+
+Slope: 0.08255915
+R-squared: 0.001499928
+Robust slope SE: 0.1625442
+Robust p-value: 0.6115107
+Robust 95% slope CI: -0.2360216 0.4011399
+
+2024: SPY ON FXE
+
+z test of coefficients:
+
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.097084   0.046486  2.0885  0.03676 *
+FXE         0.352361   0.232162  1.5177  0.12908
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.3523609
+R-squared: 0.02766068
+Robust slope SE: 0.2321618
+Robust p-value: 0.1290804
+Robust 95% slope CI: -0.102668 0.8073897
+
+2025: GLD ON FXE
+
+z test of coefficients:
+
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.149893   0.069368  2.1608  0.03071 *
+FXE         0.994469   0.171040  5.8143 6.09e-09 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.9944693
+R-squared: 0.1599592
+Robust slope SE: 0.1710397
+Robust p-value: 6.090211e-09
+Robust 95% slope CI: 0.6592378 1.329701
+
+2025: GLD ON SPY
+
+z test of coefficients:
+
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.203092   0.070817  2.8678 0.004133 **
+SPY         0.027623   0.123446  0.2238 0.822937
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.02762334
+R-squared: 0.0007350657
+Robust slope SE: 0.1234458
+Robust p-value: 0.822937
+Robust 95% slope CI: -0.2143259 0.2695726
+
+2025: USO ON SPY
+
+z test of coefficients:
+
+             Estimate Std. Error z value Pr(>|z|)
+(Intercept) -0.050889   0.123841 -0.4109 0.681131
+SPY          0.471246   0.180187  2.6153 0.008915 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Slope: 0.4712461
+R-squared: 0.08937091
+Robust slope SE: 0.1801873
+Robust p-value: 0.008914572
+Robust 95% slope CI: 0.1180856 0.8244067
+
+2025: SPY ON FXE
+
+z test of coefficients:
+
+             Estimate Std. Error z value Pr(>|z|)
+(Intercept)  0.090919   0.066824  1.3606   0.1736
+FXE         -0.328292   0.221593 -1.4815   0.1385
+
+Slope: -0.3282924
+R-squared: 0.01809565
+Robust slope SE: 0.2215932
+Robust p-value: 0.1384709
+Robust 95% slope CI: -0.762607 0.1060223
+
+ESSENTIAL REGRESSION CHECKS PASSED

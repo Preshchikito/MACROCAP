@@ -819,3 +819,290 @@ The subsequent analysis must integrate
 macroeconomic research and investment
 judgement before establishing a final
 portfolio recommendation.
+
+# Chapter 7 — Financial Econometrics and Historical Return Sensitivity
+
+## 7.1 Introduction
+
+The preceding chapters established the fund's capital deployment capacity, liquidity constraints, feasible portfolio allocations and historical risk characteristics.
+
+This chapter extends the analysis by examining historical statistical relationships among the securities considered within the discretionary macro portfolio.
+
+The objective is to determine whether estimated asset return sensitivities provide useful supplementary evidence for portfolio construction, risk management and security-specific investment research.
+
+The econometric analysis is intended to inform discretionary investment decisions rather than generate automated trading signals.
+
+## 7.2 Historical Data and Methodology
+
+The analysis uses 752 aligned daily return observations for FXE, GLD, SPY and USO between January 3, 2023 and December 31, 2025.
+
+Daily returns are derived from adjusted closing prices obtained from Yahoo Finance and expressed in percentage units.
+
+The historical relationship between two asset returns is represented using simple linear regression:
+
+**Yᵢ = α + βXᵢ + εᵢ**
+
+The fitted regression equation is:
+
+**Ŷᵢ = α̂ + β̂Xᵢ**
+
+The ordinary least squares slope and intercept estimators are:
+
+**β̂ = Cov(X,Y) ÷ Var(X)**
+
+**α̂ = Ȳ − β̂X̄**
+
+The coefficient of determination is calculated as:
+
+**R² = 1 − (SSE ÷ SST)**
+
+Four regression specifications are examined:
+
+| Model | Dependent Variable | Explanatory Variable |
+|---|---|---|
+| A | GLD | FXE |
+| B | GLD | SPY |
+| C | USO | SPY |
+| D | SPY | FXE |
+
+The models examine contemporaneous historical return relationships. They are not designed to establish causality or forecast future asset returns.
+
+## 7.3 Preliminary Mathematical Analysis
+
+The first five aligned historical return observations were used to demonstrate manual regression estimation, residual calculations, hypothesis testing and confidence interval construction.
+
+| Measure | GLD on FXE | GLD on SPY |
+|---|---:|---:|
+| Estimated slope | 0.495113 | 0.767731 |
+| R² | 0.218239 | 0.768760 |
+| Slope standard error | 0.541022 | 0.243100 |
+| Classical p-value | 0.427598 | 0.050946 |
+
+Neither estimated slope is statistically significant at the individual 5% significance level.
+
+The manual calculations were reconciled with the corresponding R regression outputs.
+
+The five-day sample serves as a mathematical demonstration rather than a sufficient empirical basis for investment decisions.
+
+Detailed workings are presented in Mathematical Exercises 10 and 11.
+
+## 7.4 Full Historical Regression Results
+
+The four regression models were subsequently estimated using all 752 historical observations.
+
+| Model | Intercept | Slope | R² | Classical p-value |
+|---|---:|---:|---:|---:|
+| GLD on FXE | 0.100335 | 0.905478 | 0.162451 | Below 2 × 10⁻¹⁶ |
+| GLD on SPY | 0.110746 | 0.085721 | 0.006490 | 0.027168 |
+| USO on SPY | −0.016254 | 0.367005 | 0.036160 | 1.49 × 10⁻⁷ |
+| SPY on FXE | 0.084032 | 0.142222 | 0.004538 | 0.064853 |
+
+GLD on FXE exhibits the greatest explanatory power among the examined models.
+
+A one-percentage-point increase in FXE returns is associated with an estimated 0.9055-percentage-point increase in fitted GLD returns.
+
+However, the model explains approximately 16.25% of observed GLD return variation, indicating that its explanatory scope remains limited.
+
+The estimated GLD-on-SPY slope declines from 0.7677 in the five-day sample to 0.0857 in the full historical sample.
+
+Its R² also decreases from approximately 76.88% to 0.65%.
+
+These differences illustrate the limitations of extrapolating investment conclusions from short historical samples.
+
+## 7.5 Regression Diagnostics and Robust Statistical Inference
+
+Regression diagnostics were conducted to assess the suitability of classical statistical inference.
+
+The diagnostic procedures included:
+
+- Breusch–Pagan tests.
+- Ljung–Box tests on residuals.
+- Ljung–Box tests on squared residuals.
+- Shapiro–Wilk normality tests.
+- Visual examination of GLD-on-SPY residual diagnostics.
+- Cook's distance for influential observation identification.
+
+At the individual 5% significance level, none of the four Breusch–Pagan tests rejected constant variance against their specified alternatives.
+
+The residual Ljung–Box tests also failed to reject the absence of autocorrelation through ten trading-day lags.
+
+However, all four squared-residual Ljung–Box tests indicated statistically significant dependence, consistent with volatility clustering.
+
+The normality tests rejected their null hypotheses across all four models.
+
+Consequently, classical inference was supplemented with Newey–West heteroskedasticity and autocorrelation consistent standard errors.
+
+The estimator uses five trading-day lags, no prewhitening and a finite-sample adjustment. The five-lag specification represents an illustrative trading-week horizon.
+
+The approximate robust confidence interval is:
+
+**CI = β̂ ± 1.96 × SE(β̂)**
+
+| Model | Robust SE | Robust p-value | Robust 95% Slope CI |
+|---|---:|---:|---|
+| GLD on FXE | 0.094439 | Below 2.2 × 10⁻¹⁶ | [0.7204, 1.0906] |
+| GLD on SPY | 0.065314 | 0.189370 | [−0.0423, 0.2137] |
+| USO on SPY | 0.127339 | 0.003950 | [0.1174, 0.6166] |
+| SPY on FXE | 0.131354 | 0.278920 | [−0.1152, 0.3997] |
+
+The GLD-on-FXE and USO-on-SPY relationships remain statistically significant under the specified robust inference methodology.
+
+The GLD-on-SPY relationship loses statistical significance.
+
+This demonstrates that statistical conclusions can change when alternative estimates of coefficient uncertainty are employed, even when the underlying OLS coefficients remain unchanged.
+
+Statistical insignificance does not establish that the true population coefficient is exactly zero.
+
+## 7.6 Influential Observation Sensitivity
+
+Cook's distance identifies April 9, 2025 as the most influential observation in the GLD-on-SPY regression.
+
+| Measure | Result |
+|---|---:|
+| Observation number | 569 |
+| Cook's distance | 0.751597 |
+| SPY return | 10.501950% |
+| GLD return | 3.699125% |
+| Original regression slope | 0.085721 |
+| Reduced-sample slope | Approximately 0.038442 |
+
+Excluding this observation reduces the estimated slope by approximately 55.15%.
+
+The substantial change demonstrates that the estimated relationship is sensitive to individual extreme market observations.
+
+The observation remains in the primary historical dataset because no data error has been established.
+
+The reduced-sample regression is retained exclusively as a sensitivity analysis.
+
+## 7.7 Historical Relationship Stability
+
+The four regression models were estimated separately for 2023, 2024 and 2025.
+
+The annual samples contain 250, 252 and 250 observations respectively.
+
+| Model | 2023 Slope | 2024 Slope | 2025 Slope |
+|---|---:|---:|---:|
+| GLD on FXE | 0.802304 | 0.907869 | 0.994469 |
+| GLD on SPY | 0.001715 | 0.317605 | 0.027623 |
+| USO on SPY | 0.399827 | 0.082559 | 0.471246 |
+| SPY on FXE | 0.526176 | 0.352361 | −0.328292 |
+
+The GLD-on-FXE relationship remains positive and statistically significant under robust inference in all three calendar years.
+
+The GLD-on-SPY relationship achieves statistical significance only in 2024.
+
+The USO-on-SPY relationship achieves statistical significance in 2023 and 2025, but not in 2024.
+
+The estimated SPY-on-FXE slope changes direction in 2025, although its negative estimate is not statistically significant.
+
+These findings suggest that historical return sensitivities should not automatically be assumed constant across market conditions.
+
+The annual comparisons are exploratory and do not constitute formal structural-break tests.
+
+## 7.8 Regression-Based Portfolio Sensitivity
+
+The estimated GLD-on-SPY and USO-on-SPY coefficients are applied to alternative portfolio allocations.
+
+The hypothetical scenario assumes that SPY returns change from 0% to −2%.
+
+Incremental fitted asset return changes are calculated as:
+
+**Δr̂ = β̂ × ΔX**
+
+The corresponding dollar impact is:
+
+**ΔP̂ = V × (Δr̂ ÷ 100)**
+
+Where V represents the initial dollar value of the asset holding.
+
+The intercept cancels when calculating incremental fitted return changes relative to the zero-SPY-return reference.
+
+The resulting partial portfolio impacts are:
+
+| Measure | Baseline | Allocation 1 | Allocation 2 |
+|---|---:|---:|---:|
+| GLD impact | −$25,716.30 | −$25,716.30 | −$25,716.30 |
+| SPY impact | −$210,000.00 | −$240,000.00 | −$240,000.00 |
+| USO impact | −$51,380.70 | −$51,380.70 | −$58,720.80 |
+| Combined partial impact | −$287,097.00 | −$317,097.00 | −$324,437.10 |
+| Partial NAV impact | −0.4785% | −0.5285% | −0.5407% |
+| Historical annualised volatility | 7.6187% | 7.8816% | 8.1130% |
+
+The baseline exhibits the smallest estimated loss under the specified partial equity sensitivity scenario.
+
+Allocation 2 experiences an additional estimated loss of $7,340.10 relative to Allocation 1 because of its additional $1 million USO holding.
+
+However, Allocation 2 also holds $1 million less FXE. Since the scenario excludes FXE exposure, it cannot establish the complete financial consequences of this substitution.
+
+The calculated impacts represent incremental model-implied sensitivities rather than forecasts of actual portfolio losses.
+
+Detailed calculations are presented in Mathematical Exercise 12.
+
+## 7.9 Investment Management Implications
+
+The econometric analysis provides several considerations for the portfolio manager.
+
+First, the persistent positive GLD-on-FXE relationship warrants investigation of potentially overlapping currency-related exposures.
+
+FXE represents euro exposure relative to the US dollar rather than a comprehensive measure of broad US dollar movements.
+
+Second, the weak and uncertain GLD-on-SPY relationship supports further investigation of gold's potential diversification benefits.
+
+It does not establish that gold will consistently protect the portfolio during equity market declines.
+
+Third, the positive USO-on-SPY relationship may reflect common sensitivity to economic growth expectations. Oil-specific supply, demand, inventory and futures-market conditions remain essential to the investment thesis.
+
+Fourth, the annual variation in estimated relationships indicates that historical sensitivities should be interpreted alongside prevailing macroeconomic conditions.
+
+Finally, lower estimated equity sensitivity does not independently establish that a portfolio offers superior expected risk-adjusted performance.
+
+The preferred allocation must integrate the econometric findings with capital capacity, liquidity, portfolio risk, mandate resilience and security-specific investment research.
+
+## 7.10 Limitations
+
+The principal limitations of the econometric analysis are:
+
+- A historical sample covering three calendar years.
+- Potentially important omitted explanatory variables.
+- Contemporaneous rather than predictive regression relationships.
+- Sensitivity to influential market observations.
+- Potential instability across market conditions.
+- Dependence of robust inference on the selected estimation specification.
+- Individual hypothesis tests without multiple-comparison adjustment.
+- Exclusion of FXE and independent macroeconomic shocks from the partial equity sensitivity scenario.
+- Exclusion of transaction costs and market impact.
+
+The regression coefficients describe estimated historical associations and do not establish causal relationships.
+
+Coefficient confidence intervals quantify estimation uncertainty rather than future asset return uncertainty.
+
+## 7.11 Reproducibility
+
+The econometric calculations are supported by a reproducible R implementation using standard statistical functions and established statistical packages.
+
+Supporting research materials include:
+
+- financial_analysis/financial_econometrics.md
+- financial_analysis/phase_05_r_output.txt
+- r/historical_regression.R
+- mathematical_appendix/exercise_10.md
+- mathematical_appendix/exercise_11.md
+- mathematical_appendix/exercise_12.md
+
+The implementation reproduces the full historical regressions, numerical diagnostic tests, robust inference, influential observation sensitivity analysis and annual relationship comparisons.
+
+Manual mathematical calculations supplement the computational analysis.
+
+## 7.12 Conclusion
+
+The econometric analysis establishes that selected historical asset return relationships differ substantially in explanatory power, statistical uncertainty and consistency.
+
+GLD on FXE provides the strongest and most consistent estimated relationship among the four examined specifications.
+
+USO on SPY retains statistically significant positive full-sample sensitivity under robust inference.
+
+GLD on SPY exhibits relatively limited explanatory power and sensitivity to both robust standard error estimation and influential observations.
+
+These findings provide supplementary evidence for portfolio construction and risk assessment without independently determining the preferred allocation.
+
+The subsequent chapter investigates the macroeconomic drivers, investment characteristics and security-specific investment theses required to support a discretionary portfolio manager recommendation.

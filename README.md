@@ -1,4 +1,3 @@
-
 # MACROCAP
 
 ### A Quantitative Capital-Capacity, Liquidity and Mandate-Resilience Engine for Discretionary Macro Funds
@@ -357,6 +356,46 @@ and concentration compliance under simplified
 execution assumptions, rather than continuous
 compliance during remediation.
 
+### Phase 05 — Financial Econometrics and Historical Return Sensitivity
+
+This phase investigates historical asset return relationships and their implications for discretionary macro portfolio management.
+
+The analysis uses 752 aligned daily return observations covering January 2023 to December 2025.
+
+Key analytical components include:
+
+- Manual ordinary least squares regression calculations.
+- Residual analysis and coefficient of determination.
+- Hypothesis testing and confidence intervals.
+- Full historical regression estimation in R.
+- Regression diagnostics and Newey–West robust inference.
+- Influential observation sensitivity analysis.
+- Annual relationship stability assessment.
+- Regression-based portfolio sensitivity calculations.
+
+#### Principal Findings
+
+| Model | Estimated Slope | R² | Robust Significance at 5% |
+|---|---:|---:|---|
+| GLD on FXE | 0.905478 | 0.162451 | Yes |
+| GLD on SPY | 0.085721 | 0.006490 | No |
+| USO on SPY | 0.367005 | 0.036160 | Yes |
+| SPY on FXE | 0.142222 | 0.004538 | No |
+
+The GLD-on-FXE relationship remains positive and statistically significant across all three calendar years.
+
+The GLD-on-SPY relationship loses statistical significance after applying robust standard errors. Its estimated slope also decreases by approximately 55.15% when the most influential observation is excluded.
+
+Under a hypothetical two-percentage-point decline in SPY returns, the candidate portfolios exhibit the following partial equity sensitivity impacts:
+
+| Portfolio | Estimated Partial Impact | Partial NAV Impact |
+|---|---:|---:|
+| Baseline | −$287,097.00 | −0.4785% |
+| Allocation 1 | −$317,097.00 | −0.5285% |
+| Allocation 2 | −$324,437.10 | −0.5407% |
+
+These findings supplement the capital capacity, liquidity and portfolio risk assessments. They do not independently determine the preferred portfolio allocation or represent forecasts of future investment performance.
+
 ## Research Documentation
 
 ### Research Foundation
@@ -367,9 +406,14 @@ compliance during remediation.
 ### Financial Analysis
 
 - [Investor Capital and Fund Accounting](financial_analysis/fund_accounting.md)
+
 - [Capital Capacity and Liquidity Analysis](financial_analysis/capital_capacity_liquidity.md)
+
 - [Constrained Capital Allocation](financial_analysis/constrained_capital_allocation.md)
+
 - [Portfolio Risk and Mandate Resilience](financial_analysis/portfolio_risk_mandate_resilience.md)
+
+- [Financial Econometrics and Historical Return Sensitivity](financial_analysis/financial_econometrics.md)
 
 ### Mathematical Appendix
 
@@ -384,6 +428,9 @@ compliance during remediation.
 | [Exercise 07](mathematical_appendix/exercise_07.md) | Portfolio variance and volatility |
 | [Exercise 08](mathematical_appendix/exercise_08.md) | Empirical portfolio volatility and mandate compliance |
 | [Exercise 09](mathematical_appendix/exercise_09.md) | Portfolio stress testing and mandate remediation |
+| [Exercise 10](mathematical_appendix/exercise_10.md) | Ordinary least squares and residual analysis |
+| [Exercise 11](mathematical_appendix/exercise_11.md) | Statistical inference and confidence intervals |
+| [Exercise 12](mathematical_appendix/exercise_12.md) | Regression-based portfolio sensitivity |
 
 ### Computational Implementation
 
@@ -393,11 +440,13 @@ compliance during remediation.
 | [historical_data.R](r/historical_data.R) | Historical price retrieval, validation and return calculation |
 | [portfolio_risk.R](r/portfolio_risk.R) | Historical statistics, covariance and portfolio volatility |
 | [historical_stress.R](r/historical_stress.R) | Historical stress-event identification and scenario replay |
+| [historical_regression.R](r/historical_regression.R) | Historical regression, statistical inference and relationship stability |
 
 ### Computational Evidence
 
 - [Phase 03 Optimisation Results](financial_analysis/phase_03_solver_output.txt)
 - [Phase 04 Historical Risk and Stress Results](financial_analysis/phase_04_r_output.txt)
+- [Phase 05 Historical Regression Results](financial_analysis/phase_05_r_output.txt)
 
 Additional research documents will be incorporated
 as the study progresses.
@@ -425,13 +474,20 @@ python python/capital_allocation.py
 
 ### R Environment
 
-The historical data retrieval script requires
-the quantmod package.
+The historical data retrieval and financial econometrics
+implementations require the following R packages:
 
-Install the package within the R console:
+- quantmod
+- lmtest
+- sandwich
+
+Install the required packages within the R console:
 
 ```r
-install.packages("quantmod", repos = "https://cloud.r-project.org")
+install.packages(
+    c("quantmod", "lmtest", "sandwich"),
+    repos = "https://cloud.r-project.org"
+)
 ```
 
 Set the R working directory to the project root.
@@ -450,14 +506,21 @@ the following order:
 source("r/historical_data.R")
 source("r/portfolio_risk.R")
 source("r/historical_stress.R")
+source("r/historical_regression.R")
 ```
 
 Historical data retrieval requires an internet
 connection and continued access to the market
 data provider.
 
-The subsequent risk and stress scripts operate
-on the locally saved historical return dataset.
+The subsequent risk, stress and regression scripts
+operate on the locally saved historical return dataset
+at `data/historical/daily_returns.csv`.
+
+The historical regression implementation reproduces
+OLS estimation, statistical inference, numerical
+diagnostics, Newey–West robust inference, influential
+observation analysis and annual relationship comparisons.
 
 Downloaded historical data are excluded from
 the repository pending redistribution review.
@@ -540,7 +603,7 @@ from investment desirability.
 | 02 | Capital Capacity and Liquidity | Completed |
 | 03 | Constrained Capital Allocation | Completed |
 | 04 | Portfolio Risk and Mandate Resilience | Completed |
-| 05 | Foundational Financial Econometrics | Pending |
+| 05 | Foundational Financial Econometrics | Completed |
 | 06 | Security-Specific Investment Research | Pending |
 | 07 | Research and Reporting Technology | Pending |
 | 08 | Investment Research and PM Recommendations | Pending |
