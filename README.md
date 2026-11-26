@@ -396,6 +396,56 @@ Under a hypothetical two-percentage-point decline in SPY returns, the candidate 
 
 These findings supplement the capital capacity, liquidity and portfolio risk assessments. They do not independently determine the preferred portfolio allocation or represent forecasts of future investment performance.
 
+### Phase 06 — Security-Specific Investment Research
+
+Security-specific research was conducted for FXE, GLD, SPY and USO using macroeconomic evidence, historical quantitative analysis and hypothetical investment scenarios.
+
+| Security | Investment Outlook | Individual Preferred Holding |
+|---|---|---:|
+| FXE | Cautiously bearish to neutral | USD 16m |
+| GLD | Neutral | USD 14m |
+| SPY | Cautiously bullish | USD 11m |
+| USO | Cautiously bearish | USD 7m |
+
+The combined individual recommendations require USD 12 million of deployment, below the minimum required deployment of USD 15 million.
+
+Four candidate portfolios were subsequently evaluated.
+
+#### Recommended Portfolio — Candidate 1B
+
+| Security | Final Holding | Portfolio Weight |
+|---|---:|---:|
+| FXE | USD 19m | 31.67% |
+| GLD | USD 14m | 23.33% |
+| SPY | USD 11.5m | 19.17% |
+| USO | USD 7m | 11.67% |
+| Cash | USD 8.5m | 14.17% |
+| Total NAV | USD 60m | 100% |
+
+| Measure | Result |
+|---|---:|
+| Capital deployment | USD 15.5m |
+| Percentage of new capital deployed | 77.5% |
+| Annualised volatility | 7.5520% |
+| Stressed execution period | 5 trading days |
+| Initial mandate compliance | Satisfied |
+
+#### Stress Testing Findings
+
+| Scenario | Portfolio P/L | Portfolio Return |
+|---|---:|---:|
+| Growth slowdown | −USD 2.805m | −4.6750% |
+| Strong US dollar | −USD 3.130m | −5.2167% |
+| Inflation shock | +USD 0.120m | +0.2000% |
+
+Candidate 1B reduces allocation breach occurrences from three to one relative to Candidate 1 across the specified stress scenarios.
+
+The improvement is achieved by reducing the initial cash allocation below its maximum permitted weight.
+
+The recommendation accepts slightly higher estimated volatility in exchange for improved cash allocation resilience.
+
+The preferred allocation remains conditional on the hypothetical mandate, historical risk estimates and synthetic liquidity assumptions.
+
 ## Research Documentation
 
 ### Research Foundation
@@ -431,6 +481,15 @@ These findings supplement the capital capacity, liquidity and portfolio risk ass
 | [Exercise 10](mathematical_appendix/exercise_10.md) | Ordinary least squares and residual analysis |
 | [Exercise 11](mathematical_appendix/exercise_11.md) | Statistical inference and confidence intervals |
 | [Exercise 12](mathematical_appendix/exercise_12.md) | Regression-based portfolio sensitivity |
+
+### Security Research and Portfolio Recommendations
+
+- [Investment Research Framework](investment_research/research_framework.md)
+- [FXE Investment Research](investment_research/fxe_research.md)
+- [GLD Investment Research](investment_research/gld_research.md)
+- [SPY Investment Research](investment_research/spy_research.md)
+- [USO Investment Research](investment_research/uso_research.md)
+- [Integrated Portfolio Analysis](investment_research/integrated_portfolio_analysis.md)
 
 ### Computational Implementation
 
@@ -595,6 +654,12 @@ slippage and market impact.
 The research distinguishes financial feasibility
 from investment desirability.
 
+Security-specific investment outlooks are conditional on the economic information available at the November 26, 2026 research cut-off.
+
+The recommended portfolio is preferred among the alternatives examined and does not represent a globally optimal allocation.
+
+The reduction in allocation breach occurrences applies only to the specified hypothetical stress scenarios.
+
 ## Research Status
 
 | Phase | Research Component | Status |
@@ -604,7 +669,7 @@ from investment desirability.
 | 03 | Constrained Capital Allocation | Completed |
 | 04 | Portfolio Risk and Mandate Resilience | Completed |
 | 05 | Foundational Financial Econometrics | Completed |
-| 06 | Security-Specific Investment Research | Pending |
+| 06 | Security-Specific Investment Research | Completed |
 | 07 | Research and Reporting Technology | Pending |
 | 08 | Investment Research and PM Recommendations | Pending |
 

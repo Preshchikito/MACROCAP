@@ -1106,3 +1106,175 @@ GLD on SPY exhibits relatively limited explanatory power and sensitivity to both
 These findings provide supplementary evidence for portfolio construction and risk assessment without independently determining the preferred allocation.
 
 The subsequent chapter investigates the macroeconomic drivers, investment characteristics and security-specific investment theses required to support a discretionary portfolio manager recommendation.
+
+
+# Chapter 8 — Security Research and Portfolio Selection
+
+## 8.1 Introduction
+
+Financial feasibility alone does not determine whether an investment allocation is desirable.
+
+This chapter combines security-specific investment research with the capital capacity, portfolio risk and mandate resilience findings established in previous chapters.
+
+The objective is to develop a suitable portfolio recommendation following a hypothetical USD 20 million investor subscription.
+
+## 8.2 Investment Research Methodology
+
+The research examines FXE, GLD, SPY and USO over a three-to-six-month investment horizon.
+
+The economic research cut-off is November 26, 2026.
+
+Each security is evaluated using the following components:
+
+- Instrument characteristics.
+- Principal economic drivers.
+- Macroeconomic outlook.
+- Historical risk and diversification.
+- Investment thesis.
+- Hypothetical return scenarios.
+- Preliminary investment recommendation.
+
+Historical quantitative evidence is based on the 752 daily return observations examined in Chapters 6 and 7.
+
+Economic evidence and investment scenarios are considered separately from historical return observations.
+
+## 8.3 Individual Security Research
+
+| Security | Investment Outlook | Principal Considerations |
+|---|---|---|
+| FXE | Cautiously bearish to neutral | Interest rate differentials, inflation and relative economic growth |
+| GLD | Neutral | Real interest rates, central bank demand and diversification |
+| SPY | Cautiously bullish | Economic growth, corporate earnings and valuation |
+| USO | Cautiously bearish | Oil supply, inventories, futures market conditions and geopolitical risks |
+
+The individual research produces the following preliminary investment preferences.
+
+All monetary values are expressed in millions of US dollars.
+
+| Security | Original Holding | Preferred Holding |
+|---|---:|---:|
+| FXE | 16 | 16 |
+| GLD | 10 | 14 |
+| SPY | 6 | 11 |
+| USO | 4 | 7 |
+| Total | 36 | 48 |
+
+The preferred holdings reflect the individual investment outlooks and historical portfolio risk findings.
+
+They remain subject to the combined portfolio restrictions.
+
+## 8.4 Portfolio Reconciliation
+
+Following the investor subscription, the fund has a NAV of USD 60 million and available cash of USD 24 million before deployment.
+
+The individual recommendations require total purchases of USD 12 million.
+
+Remaining cash = 24 − 12
+
+Remaining cash = USD 12 million
+
+Cash weight = (12 ÷ 60) × 100%
+
+Cash weight = 20%
+
+This exceeds the maximum permitted cash allocation of 15%.
+
+Additional deployment of at least USD 3 million is therefore required.
+
+This demonstrates that individually desirable investment recommendations may require adjustment when considered at the portfolio level.
+
+## 8.5 Candidate Portfolio Comparison
+
+Four candidate portfolios are examined.
+
+All holdings are expressed in millions of US dollars.
+
+| Security | Candidate 1 | Candidate 2 | Candidate 3 | Candidate 1B |
+|---|---:|---:|---:|---:|
+| FXE | 19 | 17 | 16 | 19 |
+| GLD | 14 | 14 | 15 | 14 |
+| SPY | 11 | 12 | 12 | 11.5 |
+| USO | 7 | 8 | 8 | 7 |
+| Cash | 9 | 9 | 9 | 8.5 |
+| Total NAV | 60 | 60 | 60 | 60 |
+| Capital deployment | 15 | 15 | 15 | 15.5 |
+| Annualised volatility | 7.4841% | 7.8046% | 7.9394% | 7.5520% |
+
+All four portfolios satisfy the initial investment restrictions under the five-day stressed-liquidity purchase framework.
+
+Candidate 1 has the lowest estimated historical volatility among the four alternatives.
+
+Candidate 1B increases SPY exposure by USD 500,000 relative to Candidate 1, reducing the initial cash weight from 15% to approximately 14.17%.
+
+## 8.6 Portfolio Stress Resilience
+
+The three hypothetical economic stress scenarios established in Chapter 6 are applied to the candidate portfolios.
+
+| Portfolio | Growth Slowdown P/L (USD m) | Strong Dollar P/L (USD m) | Inflation Shock P/L (USD m) | Allocation Breach Occurrences |
+|---|---:|---:|---:|---:|
+| Candidate 1 | −2.730 | −3.090 | +0.160 | 3 |
+| Candidate 2 | −3.040 | −3.190 | +0.290 | 4 |
+| Candidate 3 | −2.970 | −3.170 | +0.360 | 6 |
+| Candidate 1B | −2.805 | −3.130 | +0.120 | 1 |
+
+Candidate 1B experiences fewer allocation breaches than the other candidates across the specified scenarios.
+
+However, the additional equity exposure increases estimated volatility and adverse scenario losses relative to Candidate 1.
+
+These findings demonstrate that lower historical volatility does not necessarily imply stronger resilience to allocation breaches.
+
+## 8.7 Final Portfolio Selection
+
+Candidate 1B is selected as the preferred portfolio for recommendation to the portfolio manager.
+
+| Security | Additional Purchase (USD m) | Final Holding (USD m) | Portfolio Weight |
+|---|---:|---:|---:|
+| FXE | 3.0 | 19.0 | 31.67% |
+| GLD | 4.0 | 14.0 | 23.33% |
+| SPY | 5.5 | 11.5 | 19.17% |
+| USO | 3.0 | 7.0 | 11.67% |
+| Cash | −15.5 | 8.5 | 14.17% |
+
+Total portfolio NAV is USD 60 million.
+
+Total capital deployment is USD 15.5 million, representing 77.5% of the new investor subscription.
+
+Estimated annualised portfolio volatility is 7.5520%, below the illustrative maximum of 10%.
+
+The proposed purchases require five trading days under the assumed stressed-liquidity conditions.
+
+The recommendation preserves the preferred GLD and USO holdings while slightly increasing SPY exposure.
+
+Additional FXE exposure remains a necessary compromise under the selected allocation.
+
+## 8.8 Mandate Remediation and Monitoring
+
+Candidate 1B experiences a GLD concentration breach under the hypothetical growth slowdown.
+
+Under unchanged execution prices, the breach can be addressed by selling USD 401,250 of GLD and purchasing USD 322,000 of SPY.
+
+These trades restore the cash and concentration restrictions without changing NAV.
+
+The portfolio manager should continue to monitor security concentration, cash allocation, portfolio volatility, market liquidity and changes in the individual investment outlooks.
+
+## 8.9 Limitations
+
+The investment outlooks depend on the economic information available at the research cut-off.
+
+Historical volatility and correlation estimates do not guarantee future market behaviour.
+
+Liquidity assumptions are synthetic, while stress scenarios represent hypothetical market movements.
+
+Transaction costs, market impact and changes in execution prices are excluded from the simplified analysis.
+
+The selected portfolio is preferred among the alternatives examined rather than established as a globally optimal allocation.
+
+## 8.10 Conclusion
+
+The findings demonstrate the importance of combining capital deployment feasibility with security research, portfolio risk and mandate resilience.
+
+Candidate 1B provides a reasonable compromise between the individual investment preferences and the fund's investment restrictions.
+
+Quantitative analysis supports the discretionary investment decision without replacing portfolio management judgement.
+
+The recommendation will subsequently be developed into a portfolio manager investment report.
