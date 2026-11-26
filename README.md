@@ -141,8 +141,7 @@ redistribution review.
 | 04 | Portfolio Risk and Mandate Resilience |
 | 05 | Foundational Financial Econometrics |
 | 06 | Security-Specific Investment Research |
-| 07 | Research and Reporting Technology |
-| 08 | Investment Research and PM Recommendations |
+| 07 | Portfolio Manager Recommendation |
 
 ## Key Research Findings
 
@@ -485,11 +484,18 @@ The preferred allocation remains conditional on the hypothetical mandate, histor
 ### Security Research and Portfolio Recommendations
 
 - [Investment Research Framework](investment_research/research_framework.md)
+
 - [FXE Investment Research](investment_research/fxe_research.md)
+
 - [GLD Investment Research](investment_research/gld_research.md)
+
 - [SPY Investment Research](investment_research/spy_research.md)
+
 - [USO Investment Research](investment_research/uso_research.md)
+
 - [Integrated Portfolio Analysis](investment_research/integrated_portfolio_analysis.md)
+
+- [Portfolio Manager Investment Recommendation](investment_research/pm_recommendation.md)
 
 ### Computational Implementation
 
@@ -670,9 +676,7 @@ The reduction in allocation breach occurrences applies only to the specified hyp
 | 04 | Portfolio Risk and Mandate Resilience | Completed |
 | 05 | Foundational Financial Econometrics | Completed |
 | 06 | Security-Specific Investment Research | Completed |
-| 07 | Research and Reporting Technology | Pending |
-| 08 | Investment Research and PM Recommendations | Pending |
-
+| 07 | Portfolio Manager Recommendation | Completed |
 ## Research Disclaimer
 
 MACROCAP is an independent educational and applied

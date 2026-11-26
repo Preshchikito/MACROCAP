@@ -1277,4 +1277,4 @@ Candidate 1B provides a reasonable compromise between the individual investment 
 
 Quantitative analysis supports the discretionary investment decision without replacing portfolio management judgement.
 
-The recommendation will subsequently be developed into a portfolio manager investment report.
+The final recommendation is presented in a separate portfolio manager investment memo, summarising the proposed allocation, investment reasoning, risk considerations and monitoring requirements.
