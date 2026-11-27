@@ -310,7 +310,7 @@ The portfolio adjusts Candidate 1 by investing an additional USD 500,000 in SPY.
 
 All monetary values in the following table are expressed in millions of US dollars.
 
-| Security | Original Holding | Purchase | Final Holding | Portfolio Weight |
+| Asset | Pre-deployment Holding | Net Transaction | Final Holding | Portfolio Weight |
 |---|---:|---:|---:|---:|
 | FXE | 16 | 3 | 19 | 31.67% |
 | GLD | 10 | 4 | 14 | 23.33% |
@@ -319,7 +319,9 @@ All monetary values in the following table are expressed in millions of US dolla
 | Cash | 24 | −15.5 | 8.5 | 14.17% |
 | Total | 60 | 0 | 60 | 100% |
 
-The original cash holding shown in the table includes the USD 20 million investor subscription.
+The pre-deployment cash holding includes the USD 20 million investor subscription.
+
+Individual displayed portfolio weights may sum to 100.01% because of rounding.
 
 Total capital deployment = USD 15.5 million
 
@@ -356,7 +358,7 @@ Candidate 1B avoids cash allocation breaches across the three tested scenarios.
 
 However, a GLD concentration breach remains under the growth slowdown scenario.
 
-The additional equity exposure increases estimated annualised volatility by approximately 0.0679 percentage points and increases the growth slowdown loss by USD 75,000.
+The additional equity exposure increases estimated annualised volatility by approximately 0.0680 percentage points and increases the growth slowdown loss by USD 75,000.
 
 Candidate 1B is preferred because the improved cash allocation resilience is considered sufficient to justify these disadvantages.
 

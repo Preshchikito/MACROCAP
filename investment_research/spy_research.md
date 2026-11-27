@@ -113,12 +113,14 @@ According to the November 20, 2026 FactSet Earnings Insight figures used in this
 
 | Indicator | Value |
 |---|---:|
-| Q3 annual earnings growth | 32.9% |
-| Previous earnings growth estimate | 29.1% |
-| Q3 annual revenue growth | 14.6% |
+| Q3 blended year-on-year earnings growth | 32.9% |
+| September 30 earnings growth estimate | 29.1% |
+| Q3 blended year-on-year revenue growth | 14.6% |
 | Forward P/E ratio | 17.1 |
 | Five-year average forward P/E | 19.8 |
 | Ten-year average forward P/E | 19.1 |
+
+The blended growth figures combine actual reported results with estimates for companies that had not yet reported. As of November 20, 2026, 93% of S&P 500 companies had reported their quarterly results.
 
 The increase in the earnings growth estimate is:
 
@@ -306,26 +308,14 @@ The final investment amount remains subject to USO research, portfolio risk and 
 
 ## Sources
 
-State Street. State Street SPDR S&P 500 ETF Trust.
+1. State Street. [State Street SPDR S&P 500 ETF Trust — Product Information](https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy).
 
-https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy
+2. Federal Reserve. [FOMC Monetary Policy Statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm), October 28, 2026.
 
-Federal Reserve. FOMC monetary policy statement.
+3. Bureau of Economic Analysis. [GDP (Second Estimate) and Corporate Profits, Third Quarter 2026](https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026), November 25, 2026.
 
-https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+4. Bureau of Labor Statistics. [Consumer Price Index — October 2026](https://www.bls.gov/news.release/archives/cpi_11102026.htm), November 10, 2026.
 
-Bureau of Economic Analysis. Gross Domestic Product.
+5. Bureau of Labor Statistics. [Employment Situation — October 2026](https://www.bls.gov/news.release/archives/empsit_11062026.htm), November 6, 2026.
 
-https://www.bea.gov/data/gdp/gross-domestic-product
-
-Bureau of Labor Statistics. Consumer Price Index.
-
-https://www.bls.gov/news.release/cpi.htm
-
-Bureau of Labor Statistics. Employment Situation.
-
-https://www.bls.gov/news.release/empsit.htm
-
-FactSet. Earnings Insight. November 20, 2026.
-
-https://insight.factset.com/
+6. Butters, J. (2026). [FactSet Earnings Insight](https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf), November 20, 2026.

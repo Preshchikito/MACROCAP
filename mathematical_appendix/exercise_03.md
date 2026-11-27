@@ -7,18 +7,18 @@ cash, liquidity and concentration constraints.
 
 ## 2. Financial Assumptions
 
-- Initial portfolio NAV: USD 40 million.
-- Investor subscription: USD 20 million.
-- Adjusted NAV: USD 60 million.
-- Available cash: USD 24 million.
-- Minimum cash weight: 10%.
-- Maximum cash weight: 15%.
-- Execution horizon: 3 trading days.
-- Maximum participation rate: 5%.
-- Long-only and unleveraged portfolio.
-- Purchases only.
-- Constant security prices and zero transaction costs.
-- Cash compliance required by the end of the execution horizon.
+− Initial portfolio NAV: USD 40 million.
+− Investor subscription: USD 20 million.
+− Adjusted NAV: USD 60 million.
+− Available cash: USD 24 million.
+− Minimum cash weight: 10%.
+− Maximum cash weight: 15%.
+− Execution horizon: 3 trading days.
+− Maximum participation rate: 5%.
+− Long−only and unleveraged portfolio.
+− Purchases only.
+− Constant security prices and zero transaction costs.
+− Cash compliance required by the end of the execution horizon.
 
 All monetary figures are expressed in USD millions.
 
@@ -27,16 +27,16 @@ All monetary figures are expressed in USD millions.
 Maximum permitted holding = NAV × Maximum weight
 
 Concentration headroom =
-Maximum permitted holding - Existing holding
+Maximum permitted holding − Existing holding
 
-Post-purchase holding = Existing holding + Purchase
+Post−purchase holding = Existing holding + Purchase
 
-Portfolio weight = (Post-purchase holding / NAV) × 100%
+Portfolio weight = (Post0purchase holding ÷ NAV) × 100%
 
 ## 4. Concentration Headroom
 
 | Security | Existing Holding | Maximum Weight | Maximum Holding | Headroom |
-|---|---:|---:|---:|---:|
+|−−−|−−−:|−−−:|−−−:|−−−:|
 | FXE | 16 | 40% | 24 | 8 |
 | GLD | 10 | 25% | 15 | 5 |
 | SPY | 6 | 20% | 12 | 6 |
@@ -46,17 +46,17 @@ Portfolio weight = (Post-purchase holding / NAV) × 100%
 
 Maximum permitted holding = 60 × 0.25 = 15
 
-Concentration headroom = 15 - 10 = 5
+Concentration headroom = 15 − 10 = 5
 
 A proposed purchase of USD 6 million produces:
 
-Post-purchase holding = 10 + 6 = 16
+Post−purchase holding = 10 + 6 = 16
 
-Portfolio weight = (16 / 60) × 100% = 26.67%
+Portfolio weight = (16 ÷ 60) × 100% = 26.67%
 
-Monetary violation = 16 - 15 = 1
+Monetary violation = 16 − 15 = 1
 
-Weight violation = 26.67% - 25% = 1.67 percentage points
+Weight violation = 26.67% − 25% = 1.67 percentage points
 
 The proposed purchase satisfies the liquidity limit
 but violates the concentration constraint.
@@ -67,7 +67,7 @@ Effective purchase capacity =
 min(Liquidity capacity, Concentration headroom)
 
 | Security | Liquidity Capacity | Concentration Headroom | Effective Capacity | Restrictive Constraint |
-|---|---:|---:|---:|---|
+|−−−|−−−:|−−−:|−−−:|−−−|
 | FXE | 3.00 | 8.00 | 3.00 | Liquidity |
 | GLD | 7.50 | 5.00 | 5.00 | Concentration |
 | SPY | 4.50 | 6.00 | 4.50 | Liquidity |
@@ -88,14 +88,14 @@ Feasible deployment region:
 
 15 ≤ D ≤ 15.5
 
-Deployment flexibility = 15.5 - 15
+Deployment flexibility = 15.5 − 15
 
 Deployment flexibility = USD 0.5 million
 
 ## 6. Feasible Allocation
 
 | Asset | Initial Holding | Purchase | Final Holding | Portfolio Weight |
-|---|---:|---:|---:|---:|
+|−−−|−−−:|−−−:|−−−:|−−−:|
 | FXE | 16 | 3.00 | 19.00 | 31.67% |
 | GLD | 10 | 5.00 | 15.00 | 25.00% |
 | SPY | 6 | 4.50 | 10.50 | 17.50% |
@@ -106,9 +106,9 @@ Deployment flexibility = USD 0.5 million
 ## 7. Constraint Verification
 
 | Constraint | Verification | Result |
-|---|---|---|
+|−−−|−−−|−−−|
 | Minimum deployment | 15 ≥ 15 | Satisfied |
-| Maximum cash-based deployment | 15 ≤ 18 | Satisfied |
+| Maximum cash−based deployment | 15 ≤ 18 | Satisfied |
 | FXE liquidity | 3 ≤ 3 | Satisfied |
 | GLD liquidity | 5 ≤ 7.5 | Satisfied |
 | SPY liquidity | 4.5 ≤ 4.5 | Satisfied |
@@ -149,6 +149,6 @@ However, financial feasibility does not establish
 investment desirability.
 
 Portfolio risk, historical statistical relationships
-and security-specific investment research must be
+and security−specific investment research must be
 considered before developing a portfolio manager
 recommendation.

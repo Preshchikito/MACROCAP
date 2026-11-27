@@ -38,19 +38,19 @@ conditions.
 
 ## 4. Portfolio Weight Methodology
 
-Portfolio weight = Security holding / Total NAV
+Portfolio weight = Security holding ÷ Total NAV
 
 Baseline security weights:
 
-FXE = 19 / 60
+FXE = 19 ÷ 60
 
-GLD = 15 / 60
+GLD = 15 ÷ 60
 
-SPY = 10.5 / 60
+SPY = 10.5 ÷ 60
 
-USO = 7 / 60
+USO = 7 ÷ 60
 
-Cash = 8.5 / 60
+Cash = 8.5 ÷ 60
 
 Cash is included in total NAV but excluded from
 the covariance matrix because its variance and
@@ -64,18 +64,20 @@ points.
 | Asset | FXE | GLD | SPY | USO |
 |---|---:|---:|---:|---:|
 | FXE | 1.18080230 | 0.58463069 | 1.07506453 | 1.02336494 |
-| GLD | 0.58463069 | 1.32633756 | 1.32811523 | -1.21366763 |
-| SPY | 1.07506453 | 1.32811523 | 1.72992367 | -0.33882770 |
-| USO | 1.02336494 | -1.21366763 | -0.33882770 | 8.18465369 |
+| GLD | 0.58463069 | 1.32633756 | 1.32811523 | −1.21366763 |
+| SPY | 1.07506453 | 1.32811523 | 1.72992367 | −0.33882770 |
+| USO | 1.02336494 | −1.21366763 | −0.33882770 | 8.18465369 |
 
 The derivation of this matrix is documented in
 Mathematical Exercise 06.
 
 ## 6. Matrix-Based Portfolio Variance
 
-Portfolio variance = wᵀ Σ w
+sₚ² = wᵀ Σ w
 
 Where:
+
+sₚ² = Sample portfolio variance.
 
 w = Column vector of portfolio weights.
 
@@ -93,40 +95,40 @@ Stage 2:
 
 Portfolio variance = wᵀq
 
-Portfolio volatility = Square root of portfolio variance
+Portfolio volatility = sₚ = √(sₚ²)
 
 ## 7. Baseline Worked Calculation
 
 First matrix row:
 
-q1 = 1.18080230 × (19/60)
-   + 0.58463069 × (15/60)
-   + 1.07506453 × (10.5/60)
-   + 1.02336494 × (7/60)
+q₁ = 1.18080230 × (19÷60)
+   + 0.58463069 × (15÷60)
+   + 1.07506453 × (10.5÷60)
+   + 1.02336494 × (7÷60)
 
-q1 = 0.82760727
+q₁ = 0.82760727
 
 The complete intermediate vector is:
 
 | Component | Value |
 |---|---:|
-| q1 | 0.82760727 |
-| q2 | 0.60754305 |
-| q3 | 0.93567265 |
-| q4 | 0.91623007 |
+| q₁ | 0.82760727 |
+| q₂ | 0.60754305 |
+| q₃ | 0.93567265 |
+| q₄ | 0.91623007 |
 
 Portfolio variance:
 
-= (19/60) × q1
-+ (15/60) × q2
-+ (10.5/60) × q3
-+ (7/60) × q4
+= (19÷60) × q₁
++ (15÷60) × q₂
++ (10.5÷60) × q₃
++ (7÷60) × q₄
 
 Portfolio variance = 0.68459762
 
 Daily portfolio volatility:
 
-= sqrt(0.68459762)
+= √(0.68459762)
 
 = 0.82740415%
 

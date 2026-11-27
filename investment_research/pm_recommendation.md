@@ -2,7 +2,7 @@
 
 **Project:** MACROCAP
 
-**Research cut_off date:** November 26, 2026
+**Research cut-off date:** November 26, 2026
 
 **Investment horizon:** Three to six months
 
@@ -20,7 +20,7 @@ The recommended portfolio, Candidate 1B, balances the individual investment outl
 
 All monetary values are expressed in millions of US dollars.
 
-| Security | Original Holding | Additional Purchase | Final Holding | Portfolio Weight |
+| Asset | Pre-deployment Holding | Net Transaction | Final Holding | Portfolio Weight |
 |---|---:|---:|---:|---:|
 | FXE | 16 | 3 | 19 | 31.67% |
 | GLD | 10 | 4 | 14 | 23.33% |
@@ -29,7 +29,7 @@ All monetary values are expressed in millions of US dollars.
 | Cash | 24 | −15.5 | 8.5 | 14.17% |
 | Total | 60 | 0 | 60 | 100% |
 
-The original cash holding includes the new investor subscription.
+Individual displayed portfolio weights may sum to 100.01% because of rounding.
 
 Total capital deployment represents 77.5% of the new investor capital.
 
@@ -97,7 +97,7 @@ I recommend proceeding with Candidate 1B under the stated investment assumptions
 
 The portfolio provides a reasonable balance between capital deployment, individual investment preferences and allocation resilience.
 
-The main disadvantages are the additional FXE exposure, reduced SPY concentration headroom and slightly higher estimated volatility compared with Candidate 1.
+The main disadvantages are the additional FXE exposure relative to the original holding, together with reduced SPY concentration headroom and slightly higher estimated volatility compared with Candidate 1.
 
 The portfolio manager should monitor cash allocation, security concentration, portfolio volatility and changes in economic conditions.
 

@@ -92,7 +92,7 @@ Demand decline ≈ 2.57%
 
 Average daily inventory increase = 52 ÷ 31
 
-Average daily inventory increase ≈ 1.68 million barrels
+Average daily inventory increase ≈ 1.68 million barrels per day
 
 Recovering oil supply, weaker annual demand and increasing overall observed inventories may place downward pressure on oil prices.
 
@@ -133,7 +133,7 @@ Percentage difference ≈ 1.59%
 
 The February contract is cheaper than the January contract, indicating backwardation between these two maturities.
 
-Backwardation may support long futures investment returns, although it does not guarantee positive USO performance.
+Backwardation may provide favourable roll conditions for long futures exposure if the futures curve behaves as expected. However, the observed price difference does not represent an immediate investment profit or guarantee positive USO performance.
 
 ### 3.4 Expected Oil Market Conditions
 
@@ -147,7 +147,7 @@ The November 2026 IEA report provides the following expected annual averages for
 
 Expected surplus = 108.1 − 104.3
 
-Expected surplus = 3.8 million barrels per day
+The forecast demand figure is derived by adding the IEA's projected 2027 demand increase of 2 million barrels per day to its 2026 demand forecast of 102.3 million barrels per day. The resulting surplus is an approximate calculation based on rounded annual forecasts.
 
 If supply exceeds demand as expected, oil inventories may increase and place downward pressure on prices.
 
@@ -321,35 +321,16 @@ The final investment amount remains subject to the combined portfolio analysis a
 
 ## Sources
 
-United States Commodity Funds. United States Oil Fund.
+1. United States Commodity Funds. [United States Oil Fund — Product Information](https://www.uscfinvestments.com/uso).
 
-https://www.uscfinvestments.com/uso
+2. United States Oil Fund. [Form 10-K, year ended December 31, 2025](https://www.sec.gov/Archives/edgar/data/1327068/000110465926021501/uso-20251231x10k.htm).
 
-United States Oil Fund. Form 10-K, year ended December 31, 2025.
+3. United States Oil Fund. [Prospectus](https://www.sec.gov/Archives/edgar/data/1327068/000207187626000128/i26211_uso-424b3.htm), April 24, 2026.
 
-https://www.sec.gov/Archives/edgar/data/1327068/000110465926021501/uso-20251231x10k.htm
+4. International Energy Agency. [Oil Market Report — November 2026](https://www.iea.org/reports/oil-market-report-november-2026), November 13, 2026.
 
-United States Oil Fund. Prospectus, April 24, 2026.
+5. US Energy Information Administration. [Short-Term Energy Outlook — November 2026](https://www.eia.gov/outlooks/steo/archives/Nov26.pdf), November 10, 2026.
 
-https://www.sec.gov/Archives/edgar/data/1327068/000207187626000128/i26211_uso-424b3.htm
+6. OPEC. [Production decision by seven participating OPEC+ countries](https://www.opec.org/pr-detail/620-1-november-2026.html), November 1, 2026.
 
-International Energy Agency. Oil Market Report, November 2026.
-Published November 13, 2026.
-
-https://www.iea.org/reports/oil-market-report-november-2026
-
-US Energy Information Administration. Short-Term Energy Outlook.
-Published November 10, 2026.
-
-https://www.eia.gov/outlooks/steo/report/global_oil.php
-
-
-OPEC. Production decision by seven participating OPEC+ countries.
-November 1, 2026.
-
-https://www.opec.org/pr-detail/620-1-november-2026.html
-
-DOB Energy. Commodity Prices Reports.
-Closing prices for November 25, 2026.
-
-https://www.dobenergy.com/data/markets/prices/
+7. DOB Energy. [Data and Analytics — Selected Oil and Gas Prices](https://www.dobenergy.com/data/), closing prices for November 25, 2026. This webpage is updated periodically.

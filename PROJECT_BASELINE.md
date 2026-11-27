@@ -61,34 +61,36 @@ supported by computational tools where necessary.
 
 ### Python
 
-Python will support financial calculations where
+Python supports financial calculations where
 computational implementation provides meaningful
 analytical value.
 
 Applications include:
 
-- Financial data processing
 - Constrained capital optimisation using SciPy
-- Scenario analysis
+- Capital deployment scenario analysis
 - Numerical verification
-- Financial visualisation
 
 ### R
 
-R will support statistical and econometric analysis,
+R supports historical market data processing,
+statistical analysis and financial econometrics,
 including:
 
+- Historical adjusted price and return processing
 - Descriptive statistics
 - Covariance and correlation
 - Portfolio variance and volatility
+- Historical stress scenario replay
 - Ordinary least squares regression
 - Alpha, beta and R-squared
-- Conventional hypothesis testing
-- Confidence intervals
-- Basic residual analysis
+- Hypothesis testing and confidence intervals
+- Residual diagnostics
+- Newey–West robust standard errors
+- Regression-based portfolio sensitivity analysis
 
-Programming will remain within beginner-to-intermediate
-complexity. Extensive software architecture is outside
+Programming remains focused on financial analysis,
+with extensive software architecture outside
 the research scope.
 
 ## 5. Portfolio Framework
@@ -118,20 +120,18 @@ research.
 | 04 | Portfolio Risk and Mandate Resilience |
 | 05 | Foundational Financial Econometrics |
 | 06 | Security-Specific Investment Research |
-| 07 | AI-Assisted Research and Reporting |
-| 08 | Investment Research and PM Recommendations |
+| 07 | Investment Research and PM Recommendations |
 
 ## 7. Final Research Deliverables
 
-- Academic research manuscript
-- Mathematical appendix containing 12 competency exercises
-- Two-page executive research brief
+- Academic research manuscript in Markdown and PDF
+- Mathematical appendix containing 12 worked exercises
 - Detailed financial analysis documentation
 - Focused Python and R implementations
-- Financial tables and visualisations
+- Supporting computational outputs
 - Security-specific investment research
+- Integrated portfolio analysis
 - Investment Research and PM Recommendation Memo
-- Learning and development record
 - Reproducible GitHub research repository
 
 ## 8. Investment Decision Framework
@@ -142,14 +142,14 @@ capacity and investment desirability.
 Quantitative optimisation determines which allocations
 are financially feasible under specified constraints.
 
-Investment research determines whether those allocations
-are desirable based on macroeconomic conditions, security
-characteristics, risk considerations and investment
-objectives.
+Investment research informs the assessment of whether
+those allocations are desirable based on macroeconomic
+conditions, security characteristics, risk considerations
+and investment objectives.
 
-The final portfolio recommendation will incorporate both
+The final portfolio recommendation incorporates both
 quantitative evidence and discretionary investment
-judgment.
+judgement.
 
 ## 9. Research Boundaries
 

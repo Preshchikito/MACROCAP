@@ -4,7 +4,7 @@
 
 Independent Applied Finance Research
 
-August 2026
+November 2026
 
 ---
 
@@ -86,7 +86,7 @@ The investment universe comprises:
 
 The research adopts a mathematics-first methodology supported by beginner-to-intermediate Python and R applications where computational analysis is necessary.
 
-Synthetic portfolio assumptions are used to establish controlled financial scenarios. Historical market data will be used separately for empirical statistical and econometric analysis.
+Synthetic portfolio assumptions are used to establish controlled financial scenarios. Historical market data are used separately for empirical statistical and econometric analysis.
 
 The study does not involve live capital management, automated trading decisions, fund-level leverage or short selling.
 
@@ -99,6 +99,271 @@ A central distinction is made between capital deployment capacity and investment
 Capital deployment capacity concerns the financial feasibility of proposed allocations. Investment desirability concerns whether those allocations are justified by the available economic, statistical and security-specific evidence.
 
 The distinction provides the foundation for the portfolio recommendations developed in the later stages of the research.
+
+---
+
+# Chapter 2 — Literature Review
+
+## 2.1 Investor Capital and Fund Accounting
+
+Net asset value (NAV) represents the difference between the total assets and liabilities of an investment fund (U.S. Securities and Exchange Commission, n.d.).
+
+Investor subscriptions increase the financial resources available to a fund, while redemptions reduce those resources. However, increases in available cash do not necessarily represent equivalent increases in deployable investment capital.
+
+A fund must consider its cash reserve requirements, settlement obligations and investment restrictions before committing additional capital.
+
+This distinction provides the foundation for the capital flow and cash mandate analysis undertaken in MACROCAP.
+
+## 2.2 Market Liquidity and Execution Capacity
+
+Market liquidity influences the ability of an investment fund to purchase or sell securities.
+
+Almgren and Chriss (2001) examine the relationship between transaction costs, market impact and the risks associated with executing portfolio transactions over time.
+
+Executing large transactions rapidly may increase market impact, while extending the execution period may increase exposure to adverse price movements.
+
+MACROCAP adopts a simplified approach to execution capacity using average daily dollar trading volume, participation rates and execution horizons.
+
+The study does not implement the Almgren–Chriss execution model or explicitly estimate market impact.
+
+## 2.3 Constrained Capital Allocation
+
+Linear programming provides a mathematical approach to optimising an objective subject to linear constraints.
+
+In portfolio management, these constraints may include available capital, maximum security holdings and minimum cash reserves.
+
+MACROCAP applies linear programming to determine maximum feasible capital deployment under specified cash, liquidity and concentration restrictions.
+
+The objective is to establish financial capacity rather than maximise expected investment returns.
+
+Where several allocations achieve the same objective, further investment and risk analysis is required to distinguish between them.
+
+## 2.4 Portfolio Risk and Diversification
+
+Markowitz (1952) established a foundational framework for portfolio selection that considers expected returns and risk.
+
+Portfolio risk depends not only on the volatility of individual securities but also on the relationships between their returns and their respective portfolio weights.
+
+Consequently, a portfolio containing individually volatile investments may benefit from diversification when their returns do not move closely together.
+
+MACROCAP applies these principles through historical variance, covariance, correlation and portfolio volatility calculations.
+
+The study uses historical risk estimates to compare feasible allocations but does not construct a mean-variance efficient frontier or estimate an optimal expected-return portfolio.
+
+## 2.5 Stress Testing and Mandate Resilience
+
+Historical volatility provides useful information about portfolio risk but does not fully describe the consequences of adverse market conditions.
+
+The Basel Committee on Banking Supervision (2018) identifies stress testing as an important component of financial risk management.
+
+MACROCAP applies the general concept of stress testing through hypothetical economic shocks and historical market scenario replay.
+
+The analysis examines portfolio losses, changes in NAV, passive concentration breaches and potential corrective transactions.
+
+The Basel principles provide conceptual guidance rather than regulatory requirements applicable to the hypothetical fund.
+
+## 2.6 Financial Econometrics
+
+Regression analysis provides a statistical framework for examining relationships between financial and economic variables.
+
+Hanck et al. (2026) discuss regression estimation and statistical inference through practical applications using R.
+
+Ordinary least squares estimates linear relationships by minimising the sum of squared residuals. Hypothesis testing and confidence intervals help evaluate the uncertainty associated with estimated coefficients.
+
+Financial return data may exhibit changing variance and serial dependence, which can affect the reliability of classical statistical inference.
+
+Newey and West (1987) provide a methodology for estimating covariance matrices that account for heteroskedasticity and autocorrelation.
+
+MACROCAP applies these concepts to historical asset return relationships and regression-based portfolio sensitivity analysis.
+
+The estimated relationships are interpreted as historical statistical associations rather than causal relationships or reliable forecasts.
+
+## 2.7 Integration of Quantitative and Discretionary Research
+
+The preceding literature provides complementary foundations for evaluating financial capacity, portfolio risk and historical asset relationships.
+
+However, quantitative feasibility alone does not establish whether a proposed investment is desirable.
+
+Security-specific characteristics, macroeconomic conditions and investment expectations must also be considered.
+
+MACROCAP integrates these considerations within a hypothetical discretionary portfolio management framework.
+
+Its central contribution is an applied demonstration of how capital deployment analysis, portfolio risk assessment and security research can support a reasoned investment recommendation.
+
+The study applies established financial and statistical methods rather than proposing a new mathematical theory.
+
+---
+
+# Chapter 3 — Research Methodology
+
+## 3.1 Research Design
+
+This study adopts an applied quantitative research approach supported by discretionary investment research.
+
+A hypothetical global macro fund is used to examine the relationship between investor capital flows, financial constraints, portfolio risk and investment decisions.
+
+The methodology combines synthetic financial scenarios with historical market observations. Synthetic inputs establish controlled financial conditions, while historical observations provide an empirical basis for statistical and econometric analysis.
+
+The study follows a calculation-first approach, with Python and R used to support computational analysis and numerical verification.
+
+## 3.2 Portfolio Structure and Investment Mandate
+
+The hypothetical fund has an initial NAV of USD 40 million and invests in four exchange-traded securities alongside cash reserves.
+
+| Asset | Market Exposure | Initial Holding (USD m) | Maximum Weight |
+|---|---|---:|---:|
+| FXE | Euro currency | 16 | 40% |
+| GLD | Gold | 10 | 25% |
+| SPY | US equities | 6 | 20% |
+| USO | Crude oil futures | 4 | 15% |
+| Cash | Liquidity reserves | 4 | 15% |
+| Total | | 40 | |
+
+The principal investment restrictions are:
+
+- Long-only portfolio positions.
+- No fund-level borrowing or leverage.
+- Cash allocation between 10% and 15%.
+- Security-specific concentration limits.
+- Maximum market participation rate of 5%.
+- Illustrative annualised portfolio volatility ceiling of 10%.
+
+These restrictions are hypothetical research parameters rather than externally imposed regulatory requirements.
+
+The long-only and unleveraged restrictions apply at the portfolio level. USO obtains its underlying commodity exposure through futures contracts.
+
+## 3.3 Data Sources
+
+Three categories of data and research information are used in the study.
+
+### 3.3.1 Synthetic Financial Data
+
+Synthetic inputs include initial portfolio holdings, investor subscriptions, redemptions, average daily dollar trading volumes, participation rates and hypothetical market shocks.
+
+These inputs allow financial relationships and investment restrictions to be examined under controlled assumptions.
+
+The liquidity inputs do not represent observed trading volumes or independently estimated execution capacity.
+
+### 3.3.2 Historical Market Data
+
+Historical adjusted closing prices were retrieved from Yahoo Finance on November 25, 2026, using the quantmod package in R.
+
+| Data characteristic | Description |
+|---|---|
+| Securities | FXE, GLD, SPY and USO |
+| Price period | December 30, 2022 to December 31, 2025 |
+| Return period | January 3, 2023 to December 31, 2025 |
+| Price observations per security | 753 |
+| Return observations per security | 752 |
+| Total individual return observations | 3,008 |
+| Price field | Adjusted closing price |
+| Return frequency | Daily |
+
+The price observations were aligned by trading date and checked for missing values, duplicate dates, invalid prices and chronological consistency.
+
+Simple daily returns were calculated as:
+
+rₜ = (Pₜ ÷ Pₜ₋₁) − 1
+
+Where Pₜ represents the current adjusted closing price and Pₜ₋₁ represents the previous adjusted closing price.
+
+The first five consecutive return observations were selected for manual mathematical exercises. The complete dataset was subsequently used for empirical portfolio risk and econometric analysis.
+
+### 3.3.3 Macroeconomic and Security Research
+
+Security-specific research uses instrument information, economic publications and market reports from relevant issuers, government agencies and research organisations.
+
+The economic research cut-off date is November 26, 2026, with an investment horizon of three to six months.
+
+Detailed source references are retained within the individual security research reports.
+
+## 3.4 Capital Deployment and Optimisation
+
+The capital deployment analysis is conducted in three stages.
+
+First, investor capital flows are used to determine adjusted NAV, available cash and permissible deployment under the cash mandate.
+
+Second, market liquidity capacity and concentration headroom are calculated for each security.
+
+Third, linear programming is used to maximise total capital deployment subject to the identified financial restrictions.
+
+The optimisation is implemented using SciPy in Python.
+
+The objective is maximum feasible capital deployment rather than maximum expected investment return.
+
+Investor redemptions are examined in the fund accounting analysis, while the optimisation model focuses on additional purchases following investor subscriptions.
+
+## 3.5 Portfolio Risk and Stress Testing
+
+Historical security returns are used to calculate arithmetic means, sample variances, standard deviations, covariances and Pearson correlations.
+
+Portfolio variance is calculated as:
+
+sₚ² = wᵀ Σ w
+
+Where w represents portfolio weights and Σ represents the sample covariance matrix.
+
+Annualised portfolio volatility is estimated using 252 trading days per year.
+
+Matrix-based portfolio variance is reconciled against the sample variance of weighted daily portfolio returns.
+
+Hypothetical stress scenarios and historical market scenario replay are then used to examine portfolio losses, changes in NAV, passive allocation breaches and potential corrective transactions.
+
+Historical scenario replay uses hypothetical fixed-weight portfolios rather than actual historical fund performance.
+
+## 3.6 Econometric Analysis
+
+Simple ordinary least squares regression is used to examine historical return relationships between selected securities.
+
+The regression model is expressed as:
+
+Yᵢ = α + βXᵢ + εᵢ
+
+The analysis examines estimated coefficients, residuals, explanatory power, statistical significance and confidence intervals.
+
+The primary significance level is 5%.
+
+The full-sample analysis includes residual diagnostics, Newey–West robust standard errors, influential observation analysis and comparisons of annual regression coefficients.
+
+Estimated regression slopes are subsequently translated into incremental portfolio dollar sensitivities under a hypothetical equity return shock.
+
+The analysis investigates statistical associations rather than causal relationships or forward-looking trading signals.
+
+## 3.7 Investment Research and Portfolio Selection
+
+Individual security research examines instrument characteristics, macroeconomic drivers, historical risk, alternative investment scenarios and concentration headroom.
+
+Preliminary security recommendations are combined and evaluated against portfolio-level financial constraints.
+
+Alternative feasible portfolios are compared using historical volatility, execution requirements, allocation buffers and hypothetical stress outcomes.
+
+The final portfolio recommendation incorporates both quantitative findings and discretionary investment judgement.
+
+The selected portfolio is preferred among the alternatives examined rather than established as a globally optimal investment allocation.
+
+## 3.8 Computational Tools and Reproducibility
+
+Python is used for constrained capital allocation, while R is used for historical market data processing, statistical analysis, portfolio risk calculations and financial econometrics.
+
+Manual mathematical exercises provide verification benchmarks for the computational analysis.
+
+The supporting research documents, computational scripts and selected numerical outputs are maintained within the MACROCAP Git repository.
+
+Downloaded historical market datasets are retained locally pending confirmation of redistribution rights.
+
+## 3.9 Methodological Limitations
+
+The study is subject to several limitations:
+
+- Portfolio and liquidity assumptions are synthetic.
+- Transaction costs, slippage and market impact are not explicitly modelled.
+- Cash is assumed to generate zero returns in the portfolio risk analysis.
+- Historical statistical relationships may change across market conditions.
+- Hypothetical stress scenarios do not represent forecasts.
+- Estimated historical volatility does not guarantee future mandate compliance.
+- Cash and concentration compliance following corrective transactions does not establish post-remediation volatility compliance.
+
+The methodology provides a simplified applied finance framework rather than a complete institutional portfolio management system.
 
 ---
 
@@ -192,6 +457,8 @@ adjustment.
 
 A hypothetical market shock is applied to Scenario B
 following an illustrative USD 15 million deployment.
+
+The illustrative deployment comprises purchases of USD 5 million in FXE, USD 4 million in GLD, USD 4 million in SPY and USD 2 million in USO.
 
 | Financial Measure | Before Shock | After Shock | After Correction |
 |---|---:|---:|---:|
@@ -439,22 +706,22 @@ GLD, SPY and USO.
 
 The objective function is:
 
-Maximise D = x1 + x2 + x3 + x4
+Maximise D = x₁ + x₂ + x₃ + x₄
 
 Under the baseline USD 20 million subscription
 scenario, the individual purchase constraints are:
 
-0 ≤ x1 ≤ 3.00
+0 ≤ x₁ ≤ 3.00
 
-0 ≤ x2 ≤ 5.00
+0 ≤ x₂ ≤ 5.00
 
-0 ≤ x3 ≤ 4.50
+0 ≤ x₃ ≤ 4.50
 
-0 ≤ x4 ≤ 3.00
+0 ≤ x₄ ≤ 3.00
 
 The aggregate cash constraint is:
 
-15 ≤ x1 + x2 + x3 + x4 ≤ 18
+15 ≤ x₁ + x₂ + x₃ + x₄ ≤ 18
 
 The manual solution establishes maximum feasible
 deployment of USD 15.5 million.
@@ -565,9 +832,9 @@ The subsequent analysis therefore introduces
 portfolio covariance, correlation, volatility and
 stress testing to evaluate mandate resilience.
 
-## Chapter 6 — Portfolio Risk and Mandate Resilience
+# Chapter 6 — Portfolio Risk and Mandate Resilience
 
-### 6.1 Introduction
+## 6.1 Introduction
 
 The preceding capital allocation analysis
 establishes feasible investment capacity
@@ -580,7 +847,7 @@ This chapter extends the allocation framework
 through empirical volatility estimation,
 stress testing and mandate remediation.
 
-### 6.2 Historical Data and Sample Construction
+## 6.2 Historical Data and Sample Construction
 
 Daily adjusted closing prices for FXE, GLD,
 SPY and USO were retrieved from Yahoo Finance
@@ -603,7 +870,7 @@ primary empirical risk analysis.
 Reported validation identified no missing
 price or return observations.
 
-### 6.3 Descriptive Statistics and Diversification
+## 6.3 Descriptive Statistics and Diversification
 
 | Security | Mean Daily Return (%) | Annualised Volatility (%) |
 |---|---:|---:|
@@ -627,7 +894,7 @@ The substantial difference demonstrates
 the sensitivity of correlation estimates
 to the selected observation period.
 
-### 6.4 Portfolio Risk Methodology
+## 6.4 Portfolio Risk Methodology
 
 Aggregate portfolio variance is calculated
 using the quadratic form:
@@ -649,7 +916,7 @@ Annualised volatility is obtained by
 multiplying daily standard deviation
 by the square root of 252.
 
-### 6.5 Empirical Portfolio Risk Results
+## 6.5 Empirical Portfolio Risk Results
 
 | Portfolio | Deployment (USD m) | Annualised Volatility (%) |
 |---|---:|---:|
@@ -673,11 +940,23 @@ These results demonstrate that alternative
 maximum-deployment allocations can produce
 different levels of aggregate portfolio risk.
 
-### 6.6 Hypothetical Macroeconomic Stress Testing
+## 6.6 Hypothetical Macroeconomic Stress Testing
 
 Three hypothetical scenarios examine adverse
 growth conditions, US dollar strengthening
 and an inflation-related oil supply shock.
+
+The assumed security-level returns are:
+
+| Scenario | FXE | GLD | SPY | USO | Cash |
+|---|---:|---:|---:|---:|---:|
+| Growth shock | −2% | +5% | −15% | −20% | 0% |
+| USD strengthening | −5% | −3% | −8% | −12% | 0% |
+| Inflation and oil supply shock | −3% | +4% | −8% | +15% | 0% |
+
+These shocks are synthetic research assumptions rather than forecasts or estimated probabilities.
+
+The resulting portfolio returns are:
 
 | Scenario | Baseline Return (%) | Allocation 1 Return (%) |
 |---|---:|---:|
@@ -691,7 +970,7 @@ outcomes across the specified scenarios.
 These results remain conditional on
 the assumed security price shocks.
 
-### 6.7 Passive Mandate Breaches
+## 6.7 Passive Mandate Breaches
 
 Market-induced changes in portfolio NAV
 and individual security values can alter
@@ -709,7 +988,7 @@ Historical volatility compliance therefore
 does not guarantee compliance with
 other portfolio mandate restrictions.
 
-### 6.8 Mandate Remediation and Liquidity
+## 6.8 Mandate Remediation and Liquidity
 
 Correcting one restriction may create
 another breach.
@@ -731,7 +1010,7 @@ a single GLD sale of USD 0.5775 million
 restores both concentration and cash
 compliance within one assumed trading day.
 
-### 6.9 Concentration Buffers
+## 6.9 Concentration Buffers
 
 Restoring a security to its maximum
 permitted weight provides no immediate
@@ -752,7 +1031,7 @@ Buffer selection therefore involves a
 trade-off between investment exposure,
 execution requirements and mandate resilience.
 
-### 6.10 Historical Stress Event Analysis
+## 6.10 Historical Stress Event Analysis
 
 The lowest hypothetical fixed-weight daily
 portfolio returns within the historical
@@ -773,7 +1052,7 @@ increases in relative portfolio weight
 because its depreciation is smaller
 than the aggregate portfolio decline.
 
-### 6.11 Implications for Portfolio Selection
+## 6.11 Implications for Portfolio Selection
 
 The findings demonstrate that capital
 capacity, portfolio volatility and
@@ -788,7 +1067,7 @@ must additionally consider economic
 conditions, expected investment outcomes
 and security-specific downside risks.
 
-### 6.12 Research Limitations
+## 6.12 Research Limitations
 
 Historical observations do not guarantee
 future return or volatility behaviour.
@@ -1200,7 +1479,7 @@ All holdings are expressed in millions of US dollars.
 | Capital deployment | 15 | 15 | 15 | 15.5 |
 | Annualised volatility | 7.4841% | 7.8046% | 7.9394% | 7.5520% |
 
-All four portfolios satisfy the initial investment restrictions under the five-day stressed-liquidity purchase framework.
+All four portfolios satisfy the post-deployment cash and concentration restrictions, the illustrative historical volatility ceiling and the assumed five-day stressed-liquidity purchase limits.
 
 Candidate 1 has the lowest estimated historical volatility among the four alternatives.
 
@@ -1227,13 +1506,18 @@ These findings demonstrate that lower historical volatility does not necessarily
 
 Candidate 1B is selected as the preferred portfolio for recommendation to the portfolio manager.
 
-| Security | Additional Purchase (USD m) | Final Holding (USD m) | Portfolio Weight |
-|---|---:|---:|---:|
-| FXE | 3.0 | 19.0 | 31.67% |
-| GLD | 4.0 | 14.0 | 23.33% |
-| SPY | 5.5 | 11.5 | 19.17% |
-| USO | 3.0 | 7.0 | 11.67% |
-| Cash | −15.5 | 8.5 | 14.17% |
+| Security | Pre-deployment Holding (USD m) | Net Transaction (USD m) | Final Holding (USD m) | Portfolio Weight |
+|---|---:|---:|---:|---:|
+| FXE | 16.0 | +3.0 | 19.0 | 31.67% |
+| GLD | 10.0 | +4.0 | 14.0 | 23.33% |
+| SPY | 6.0 | +5.5 | 11.5 | 19.17% |
+| USO | 4.0 | +3.0 | 7.0 | 11.67% |
+| Cash | 24.0 | −15.5 | 8.5 | 14.17% |
+| Total | 60.0 | 0.0 | 60.0 | 100.00% |
+
+The pre-deployment cash holding includes the USD 20 million investor subscription.
+
+Individual displayed portfolio weights may sum to 100.01% because of rounding.
 
 Total portfolio NAV is USD 60 million.
 
@@ -1278,3 +1562,242 @@ Candidate 1B provides a reasonable compromise between the individual investment 
 Quantitative analysis supports the discretionary investment decision without replacing portfolio management judgement.
 
 The final recommendation is presented in a separate portfolio manager investment memo, summarising the proposed allocation, investment reasoning, risk considerations and monitoring requirements.
+
+---
+
+# Chapter 9 — Discussion and Conclusion
+
+## 9.1 Discussion of Principal Findings
+
+The findings demonstrate that an increase in investor capital does not necessarily produce an equivalent increase in feasible investment capacity.
+
+Following the USD 20 million investor subscription, the hypothetical fund's NAV increases from USD 40 million to USD 60 million, while available cash increases to USD 24 million.
+
+The cash mandate requires capital deployment of between USD 15 million and USD 18 million.
+
+However, incorporating liquidity and concentration constraints reduces maximum feasible deployment to USD 15.5 million under normal three-day execution conditions.
+
+A 20% reduction in assumed market liquidity makes the three-day execution scenario infeasible, producing a deployment shortfall of USD 1.6 million.
+
+Extending the execution horizon to four trading days restores feasibility, while a five-day horizon permits maximum deployment of USD 18 million.
+
+These findings demonstrate the importance of considering market liquidity and investment restrictions when assessing the capacity of a fund to absorb additional investor capital.
+
+## 9.2 Portfolio Risk and Mandate Resilience
+
+Historical portfolio risk analysis demonstrates that alternative allocations can produce different levels of aggregate volatility despite achieving the same capital deployment objective.
+
+All five portfolios examined in the initial empirical risk analysis satisfy the illustrative 10% annualised volatility ceiling.
+
+However, hypothetical and historical stress testing identifies passive concentration and cash allocation breaches.
+
+These findings demonstrate that historical volatility compliance does not guarantee compliance with other investment restrictions during adverse market conditions.
+
+Portfolio resilience therefore depends on individual security exposures, diversification, available mandate buffers and the ability to undertake corrective transactions.
+
+## 9.3 Financial Econometric Findings
+
+The econometric analysis demonstrates the importance of sample size, estimation uncertainty and statistical assumptions when interpreting historical return relationships.
+
+Several relationships observed within the five-day sample differ substantially from those estimated using the complete 752-observation dataset.
+
+The application of Newey–West robust standard errors also changes the statistical significance of some estimated relationships.
+
+These findings highlight the limitations of relying exclusively on historical correlations, regression coefficients or conventional statistical significance when making investment decisions.
+
+The econometric results provide supporting information for portfolio management rather than independent trading signals.
+
+## 9.4 Final Portfolio Recommendation
+
+The individual security recommendations initially produce total capital deployment of USD 12 million, which is insufficient to satisfy the maximum cash weight restriction.
+
+Alternative portfolios are therefore evaluated to reconcile individual investment preferences with portfolio-level financial requirements.
+
+Candidate 1B is selected as the preferred allocation.
+
+| Asset | Final Holding (USD m) | Portfolio Weight |
+|---|---:|---:|
+| FXE | 19.0 | 31.67% |
+| GLD | 14.0 | 23.33% |
+| SPY | 11.5 | 19.17% |
+| USO | 7.0 | 11.67% |
+| Cash | 8.5 | 14.17% |
+| Total NAV | 60.0 | 100.00% |
+
+Individual displayed weights may sum to 100.01% because of rounding.
+
+The recommended portfolio deploys USD 15.5 million, equivalent to 77.5% of the new investor subscription.
+
+Its estimated annualised volatility is 7.5520%, below the illustrative 10% ceiling.
+
+The portfolio satisfies the cash and concentration restrictions upon completion of deployment and requires five trading days under the assumed stressed-liquidity conditions.
+
+Compared with Candidate 1, Candidate 1B reduces allocation breach occurrences from three to one across the three hypothetical stress scenarios.
+
+This improvement is achieved at the expense of slightly higher historical volatility and greater losses under the adverse scenarios examined.
+
+The recommendation therefore represents a discretionary compromise between investment preferences, financial feasibility and allocation resilience.
+
+## 9.5 Implications for Discretionary Portfolio Management
+
+The study identifies three important considerations for discretionary portfolio management.
+
+First, available investment capital must be distinguished from financially deployable capital.
+
+Second, maximum feasible capital deployment does not necessarily produce the most desirable investment allocation.
+
+Third, quantitative analysis can inform discretionary investment judgement without independently determining the final investment decision.
+
+A portfolio manager must consider financial restrictions, historical risk, economic conditions and security-specific investment characteristics when evaluating proposed allocations.
+
+## 9.6 Research Limitations
+
+The study uses a hypothetical fund with synthetic liquidity inputs and investment restrictions.
+
+Transaction costs, market impact, slippage and subsequent price movements are excluded from the capital deployment and remediation calculations.
+
+Historical market data cover a limited observation period, and estimated statistical relationships may change across economic conditions.
+
+The security research does not include independent asset valuation models or quantified expected-return forecasts.
+
+The final recommendation is preferred among the alternatives examined but is not established as a globally optimal portfolio.
+
+Consequently, the findings should be interpreted within the stated research assumptions rather than as evidence of actual investment performance.
+
+## 9.7 Recommendations for Further Research
+
+Future research could extend the framework by incorporating observed market liquidity, transaction costs, investor redemption constraints and broader investment opportunities.
+
+Additional investigation could examine portfolio behaviour across longer historical periods and changing economic regimes.
+
+The framework could also be extended to accommodate short selling, derivatives and fund-level leverage, subject to appropriate risk-management restrictions.
+
+These extensions remain outside the scope of the present study.
+
+## 9.8 Conclusion
+
+MACROCAP demonstrates how financial mathematics, constrained optimisation, portfolio risk analysis, foundational financial econometrics and security-specific research can be integrated within a discretionary investment framework.
+
+The research establishes a distinction between capital deployment capacity and investment desirability.
+
+The findings indicate that responsible capital allocation requires more than identifying available cash or maximising investment exposure.
+
+By integrating quantitative financial analysis with discretionary investment judgement, the study develops a justified portfolio recommendation that satisfies the initial financial restrictions while considering the potential consequences of adverse market conditions.
+
+The resulting framework provides a foundation for further research into capital allocation and risk management within discretionary global macro funds.
+
+---
+
+# References
+
+## Academic and Theoretical Literature
+
+Almgren, R., & Chriss, N. (2001). Optimal execution of portfolio transactions. Journal of Risk. https://doi.org/10.21314/JOR.2001.041
+
+Basel Committee on Banking Supervision. (2018). Stress testing principles. Bank for International Settlements. https://www.bis.org/publications/201810-guidelines-stress-testing-principles
+
+Hanck, C., Arnold, M., Gerber, A., & Schmelzer, M. (2026). Introduction to econometrics with R. University of Duisburg-Essen. https://www.econometrics-with-r.org/
+
+Markowitz, H. (1952). Portfolio selection. The Journal of Finance, 7(1), 77–91. https://doi.org/10.1111/j.1540-6261.1952.tb01525.x
+
+Newey, W. K., & West, K. D. (1987). A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix. Econometrica, 55(3), 703–708. https://doi.org/10.2307/1913610
+
+U.S. Securities and Exchange Commission. (n.d.). Net asset value. Investor.gov. https://www.investor.gov/introduction-investing/investing-basics/glossary/net-asset-value
+
+## Historical Market Data and Computational Resources
+
+Yahoo Finance. Historical adjusted closing prices for FXE, GLD, SPY and USO. Retrieved November 25, 2026, through the quantmod package in R.
+
+https://finance.yahoo.com/
+
+R Project for Statistical Computing. quantmod package documentation: Load and Manage Data from Multiple Sources.
+
+https://search.r-project.org/CRAN/refmans/quantmod/html/getSymbols.html
+
+SciPy. Linear programming documentation: scipy.optimize.linprog.
+
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linprog.html
+
+## Economic and Security Research
+
+Bureau of Economic Analysis. (2026, November 25). GDP (Second Estimate) and Corporate Profits, Third Quarter 2026.
+
+https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026
+
+Bureau of Labor Statistics. (2026, October 14). Consumer Price Index — September 2026.
+
+https://www.bls.gov/news.release/archives/cpi_10142026.htm
+
+Bureau of Labor Statistics. (2026, November 10). Consumer Price Index — October 2026.
+
+https://www.bls.gov/news.release/archives/cpi_11102026.htm
+
+Bureau of Labor Statistics. (2026, November 6). Employment Situation — October 2026.
+
+https://www.bls.gov/news.release/archives/empsit_11062026.htm
+
+Butters, J. (2026, November 20). Earnings Insight. FactSet Research Systems.
+
+https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf?_hsmi=73209100
+
+European Central Bank. (2026). Economic Bulletin, Issue 7.
+
+https://www.ecb.europa.eu/press/economic-bulletin/html/eb202607.en.html
+
+Eurostat. (2026, November 13). GDP and Employment.
+
+https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-13112026-ap
+
+Eurostat. (2026, November 18). Annual Inflation up to 4.0% in the Euro Area.
+
+https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap
+
+Federal Reserve. (2026, October 28). Federal Open Market Committee Statement.
+
+https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
+
+Federal Reserve Bank of St. Louis. 10-Year Treasury Inflation-Indexed Security Yield (DFII10).
+
+https://fred.stlouisfed.org/series/DFII10
+
+Federal Reserve Bank of St. Louis. Nominal Broad U.S. Dollar Index (DTWEXBGS).
+
+https://fred.stlouisfed.org/series/DTWEXBGS
+
+International Energy Agency. (2026, November 13). Oil Market Report — November 2026.
+
+https://www.iea.org/reports/oil-market-report-november-2026
+
+Invesco. CurrencyShares Euro Trust — Product Information.
+
+https://www.invesco.com/us/en/financial-products/etfs/invesco-currencyshares-euro-trust.html
+
+OPEC. (2026, November 1). Production Decision by Seven Participating OPEC+ Countries.
+
+https://www.opec.org/pr-detail/620-1-november-2026.html
+
+State Street. SPDR S&P 500 ETF Trust — Product Information.
+
+https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy
+
+United States Commodity Funds. United States Oil Fund — Product Information.
+
+https://www.uscfinvestments.com/uso
+
+U.S. Energy Information Administration. (2026, November 10). Short-Term Energy Outlook — November 2026.
+
+https://www.eia.gov/outlooks/steo/archives/Nov26.pdf
+
+World Gold Council. (2026, November 3). Gold Demand Trends — Q3 2026.
+
+https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026
+
+World Gold Council. (2026, November 5). Gold ETF Flows — October 2026.
+
+https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11
+
+World Gold Trust Services. SPDR Gold Shares — Product Information.
+
+https://www.spdrgoldshares.com/usa/gld/
+
+Additional instrument filings, dated market observations and supporting references are retained in the individual security research reports accompanying this manuscript.

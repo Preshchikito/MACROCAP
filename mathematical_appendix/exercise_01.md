@@ -1,5 +1,4 @@
-
-# Exercise 01 — Investor Capital Flows and Cash Mandate Analysis
+# Mathematical Exercise 01 — Investor Capital Flows and Cash Mandate Analysis
 
 ## 1. Objective
 
@@ -203,4 +202,3 @@ However, available cash does not represent unrestricted deployable capital.
 Under the specified cash mandate, permissible capital deployment ranges from $2.25 million to $4.50 million.
 
 The actual feasible allocation remains subject to additional liquidity, concentration and portfolio risk constraints examined in subsequent stages of MACROCAP.
-

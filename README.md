@@ -86,7 +86,7 @@ long-only, unleveraged discretionary global macro fund.
 | Restriction | Requirement |
 |---|---|
 | Portfolio direction | Long-only |
-| Leverage | None |
+| Fund-level leverage | None |
 | Cash allocation | 10%–15% of NAV |
 | FXE concentration | Maximum 40% of NAV |
 | GLD concentration | Maximum 25% of NAV |
@@ -410,6 +410,13 @@ The combined individual recommendations require USD 12 million of deployment, be
 
 Four candidate portfolios were subsequently evaluated.
 
+### Phase 07 — Portfolio Manager Recommendation
+
+Following the integrated portfolio analysis, Candidate 1B
+was selected as the preferred allocation based on financial
+feasibility, historical risk, security-specific research
+and mandate resilience.
+
 #### Recommended Portfolio — Candidate 1B
 
 | Security | Final Holding | Portfolio Weight |
@@ -427,7 +434,11 @@ Four candidate portfolios were subsequently evaluated.
 | Percentage of new capital deployed | 77.5% |
 | Annualised volatility | 7.5520% |
 | Stressed execution period | 5 trading days |
-| Initial mandate compliance | Satisfied |
+| Post-deployment cash and concentration compliance | Satisfied |
+| Historical volatility ceiling compliance | Satisfied |
+
+Individual displayed portfolio weights may sum to
+100.01% because of rounding.
 
 #### Stress Testing Findings
 
@@ -450,7 +461,10 @@ The preferred allocation remains conditional on the hypothetical mandate, histor
 ### Research Foundation
 
 - [Research Baseline](PROJECT_BASELINE.md)
+
 - [Academic Research Manuscript](research/manuscript.md)
+
+- [Academic Research Manuscript (PDF)](research/MACROCAP_Academic_Manuscript.pdf)
 
 ### Financial Analysis
 
@@ -513,9 +527,6 @@ The preferred allocation remains conditional on the hypothetical mandate, histor
 - [Phase 04 Historical Risk and Stress Results](financial_analysis/phase_04_r_output.txt)
 - [Phase 05 Historical Regression Results](financial_analysis/phase_05_r_output.txt)
 
-Additional research documents will be incorporated
-as the study progresses.
-
 ## Computational Reproduction
 
 ### Python Environment
@@ -563,6 +574,17 @@ if it does not already exist:
 ```r
 dir.create("data/historical", recursive = TRUE, showWarnings = FALSE)
 ```
+
+The data retrieval script should be executed when
+reconstructing the historical dataset in a fresh
+research environment.
+
+Where the original downloaded dataset is available,
+retain it and execute only the subsequent risk,
+stress and regression scripts.
+
+Re-running the retrieval script may overwrite the
+original dataset with revised provider observations.
 
 Execute the historical analysis scripts in
 the following order:

@@ -36,7 +36,7 @@ Returns are expressed in percentage-point units.
 
 Variance and covariance are expressed in squared percentage-point units.
 
-The symbol ρ denotes the sample correlation coefficient throughout this exercise.
+The symbol rₓᵧ denotes the sample correlation coefficient throughout this exercise.
 
 ## 4. Regression Methodology
 
@@ -347,9 +347,9 @@ Alternatively:
 
 For simple OLS regression with an intercept:
 
-**R² = ρ²**
+**R² = rₓᵧ²**
 
-Where ρ is the sample correlation between the explanatory and dependent variables.
+Where rₓᵧ is the sample correlation between the explanatory and dependent variables.
 
 ## 9. Model A — Explanatory Power
 
@@ -387,7 +387,7 @@ R² ≈ 1 − (4.14751696 ÷ 5.30535023)
 
 ### 9.5 Squared Correlation Verification
 
-R² = ρ²
+R² = rₓᵧ²
 
 R² ≈ (0.46716036)²
 
@@ -447,7 +447,7 @@ R² ≈ 1 − (1.22681172 ÷ 5.30535023)
 
 ### 10.5 Squared Correlation Verification
 
-R² = ρ²
+R² = rₓᵧ²
 
 R² ≈ (0.87678933)²
 
@@ -545,7 +545,7 @@ Both fitted models satisfy the following properties within numerical rounding to
 - SSE ≥ 0
 - SSR ≥ 0
 - 0 ≤ R² ≤ 1
-- R² = ρ²
+- R² = rₓᵧ²
 - α̂ + β̂X̄ = Ȳ
 - ∑ᵢ₌₁ⁿ eᵢ = 0
 - ∑ᵢ₌₁ⁿ Xᵢeᵢ = 0

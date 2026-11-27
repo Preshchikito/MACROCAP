@@ -58,7 +58,7 @@ Approximate real policy rate = Nominal policy rate − Annual inflation
 
 Approximate real policy rate difference = 0.175% − (−1.30%) = 1.475 percentage points
 
-Both comparisons currently favour the US dollar. The real policy rate calculation is a simple backward-looking estimate, not a measure of the real return investors will actually earn. September inflation is used for a matched comparison; US CPI and euro-area HICP also differ in their measurement methods [4, 5].
+Both interest rate differentials suggest potential support for the US dollar, although exchange rates also depend on market expectations and other economic factors. The real policy rate calculation is a simple backward-looking estimate, not a measure of the real return investors will actually earn. September inflation is used for a matched comparison; US CPI and euro-area HICP also differ in their measurement methods [5, 9].
 
 The ECB reported that, on October 28, markets anticipated about 43 basis points of additional ECB tightening by the end of March 2027. The euro had fallen 4.2% against the dollar between September 10 and October 28 [4]. These are dated market observations, not current November 26 pricing. Further dollar appreciation is therefore not guaranteed.
 
@@ -162,10 +162,19 @@ The final decision will also depend on research for GLD, SPY and USO. Current ma
 ## Sources
 
 1. Invesco. [CurrencyShares Euro Trust — product information](https://www.invesco.com/us/en/financial-products/etfs/invesco-currencyshares-euro-trust.html).
+
 2. Invesco CurrencyShares Euro Trust. [Form 10-K for the year ended December 31, 2025](https://www.sec.gov/Archives/edgar/data/1328598/000119312526083564/fxe-20251231.htm), Items 1 and 1A.
+
 3. Federal Reserve. [FOMC statement, October 28, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm).
-4. European Central Bank. [Economic Bulletin, Issue 7, 2026](https://www.ecb.europa.eu/press/economic-bulletin/html/eb202607.en.html).
+
+4. European Central Bank. [Economic Bulletin, Issue 7, 2026](https://www.ecb.europa.eu/press/economic-bulletin/html/eb202607.en.html), November 12, 2026.
+
 5. Eurostat. [Annual inflation up to 4.0% in the euro area, November 18, 2026](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap).
+
 6. Bureau of Economic Analysis. [GDP (second estimate) and corporate profits, third quarter 2026, November 25, 2026](https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026/).
+
 7. Eurostat. [GDP and employment, November 13, 2026](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-13112026-ap).
-8. Bureau of Labor Statistics. [Employment Situation — October 2026](https://www.bls.gov/news.release/empsit.htm), November 6, 2026. This release page is updated over time.
+
+8. Bureau of Labor Statistics. [Employment Situation — October 2026](https://www.bls.gov/news.release/archives/empsit_11062026.htm), November 6, 2026.
+
+9. Bureau of Labor Statistics. [Consumer Price Index — September 2026](https://www.bls.gov/news.release/archives/cpi_10142026.htm), October 14, 2026.

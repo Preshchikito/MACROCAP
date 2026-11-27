@@ -52,8 +52,8 @@ The 10-year US inflation-indexed Treasury yield provides a market-based measure 
 
 | Indicator | Earlier observation | Later observation |
 |---|---:|---:|
-| 10-year real yield | 2.88% (Nov 19) | 2.79% (Nov 23) |
-| Broad US dollar index | 122.6503 (Nov 13) | 123.5978 (Nov 20) |
+| 10-year real yield | 2.88% (Nov 19, 2026) | 2.79% (Nov 23, 2026) |
+| Broad US dollar index | 122.6503 (Nov 13, 2026) | 123.5978 (Nov 20, 2026) |
 
 Real yield change = 2.79% − 2.88% = −9 basis points
 
@@ -91,7 +91,7 @@ Beginning AUM = 542 ÷ 0.94 ≈ USD 576.60 billion
 
 Implied investment P/L = 542 − 576.60 − 2.70 ≈ −USD 37.30 billion
 
-Positive investor inflows can occur alongside falling AUM when the underlying investments lose value. The calculated loss is an approximate accounting residual, not a separately published investment loss.
+Positive investor inflows can occur alongside falling AUM when the underlying investments lose value. The calculated loss is an approximate accounting residual based on rounded published AUM and flow figures. It is not a separately reported investment loss and may also reflect other valuation adjustments.
 
 ### 3.3 Overall Outlook
 
@@ -144,7 +144,7 @@ Maintaining FXE at USD 16 million and limiting GLD to USD 14 million would allow
 
 The outlook for GLD is neutral over the next three to six months.
 
-Strong central bank purchases and positive gold ETF inflows may support gold prices. However, relatively high US real yields and recent dollar strength may limit further price increases.
+Strong central bank purchases and positive gold ETF inflows may support gold prices. However, positive US real yields and recent dollar appreciation may limit further price increases.
 
 Gold may also provide diversification benefits because of its relatively low historical correlations with SPY and USO.
 

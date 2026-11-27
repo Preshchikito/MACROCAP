@@ -110,7 +110,7 @@ Therefore:
 
 ### 4.7 Decision Rule
 
-Reject H₀ when the absolute calculated t-statistic exceeds the corresponding critical value.
+Reject H₀ when the absolute calculated t-statistic is greater than or equal to the corresponding critical value.
 
 Equivalently, reject H₀ when the p-value is less than or equal to the significance level.
 
