@@ -2,6 +2,10 @@
 
 ### A Quantitative Capital-Capacity, Liquidity and Mandate-Resilience Engine for Discretionary Macro Funds
 
+**Author:** Chijioke Precious Chukwuebuka
+**Year:** 2026
+**Research Type:** Independent Applied Finance Research
+
 ## Research Overview
 
 MACROCAP is an independent applied finance research
@@ -699,6 +703,13 @@ The reduction in allocation breach occurrences applies only to the specified hyp
 | 05 | Foundational Financial Econometrics | Completed |
 | 06 | Security-Specific Investment Research | Completed |
 | 07 | Portfolio Manager Recommendation | Completed |
+
+## Suggested Citation
+
+Chijioke, P. C. (2026). *MACROCAP: A Quantitative Capital-Capacity, Liquidity and Mandate-Resilience Engine for Discretionary Macro Funds*. Independent research manuscript.
+
+https://github.com/Preshchikito/MACROCAP
+
 ## Research Disclaimer
 
 MACROCAP is an independent educational and applied
